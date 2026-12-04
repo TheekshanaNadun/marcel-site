@@ -1,0 +1,4 @@
+Add two photos of Dr. de Roos here (JPG, about 1200px tall, under 400 KB each):
+  portrait.jpg  - main portrait for the top of the page (portrait orientation, 4:5)
+  about.jpg     - second photo, e.g. in his practice (portrait orientation, 5:6)
+Until they are added, a neutral placeholder is shown.

@@ -1,0 +1,6 @@
+.DS_Store
+data/
+*.sqlite*
+.gcal-cache.json
+.env
+*.zip

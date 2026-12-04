@@ -1,0 +1,9 @@
+.DS_Store
+.git
+.dockerignore
+README.txt
+.gcal-cache.json
+images/PUT-PHOTOS-HERE.txt
+data
+*.sqlite*
+.gitignore

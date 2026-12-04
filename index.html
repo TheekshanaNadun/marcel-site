@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dr. Marcel de Roos | Psychologist in Colombo, Sri Lanka</title>
+<meta name="description" content="Dr. Marcel de Roos, Dutch psychologist (PhD) with 30+ years of experience. Psychotherapy, couple therapy, counselling and executive coaching in Nugegoda, Colombo. Book an appointment online.">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/inter@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/fraunces@5/index.css">
+<style>
+:root{
+  --o:#E2580B; --o-d:#B9460A; --o-50:#FFF6EF; --o-100:#FDE8D8; --o-200:#F9CFAE;
+  --ink:#1B1714; --ink-2:#3A342F; --body:#5B544E; --muted:#8C847D; --line:#EEE8E2; --line-2:#E2DAD2;
+  --paper:#FFFFFF; --cream:#FBF8F4;
+  --r-sm:10px; --r:16px; --r-lg:24px; --max:1200px;
+  --serif:'Fraunces Variable','Fraunces',Georgia,'Times New Roman',serif;
+  --sans:'Inter Variable','Inter',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  --shadow:0 1px 2px rgba(27,23,20,.04),0 12px 32px -12px rgba(27,23,20,.14);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{overflow-x:clip;font-family:var(--sans);font-size:16px;line-height:1.65;color:var(--body);background:var(--paper);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+img{display:block;max-width:100%}
+[hidden]{display:none!important}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 28px}
+.ic{width:20px;height:20px;flex-shrink:0;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ic-sm{width:16px;height:16px}
+
+/* Type scale */
+.display{font-family:var(--serif);font-weight:440;color:var(--ink);font-size:clamp(2.5rem,5.6vw,4.4rem);line-height:1.04;letter-spacing:-.025em;font-variation-settings:"opsz" 144}
+.display em{font-style:italic;color:var(--o);font-weight:400}
+.h2{font-family:var(--serif);font-weight:450;color:var(--ink);font-size:clamp(2rem,3.6vw,2.9rem);line-height:1.1;letter-spacing:-.02em;font-variation-settings:"opsz" 120}
+.h2 em{font-style:italic;color:var(--o);font-weight:400}
+.h3{font-family:var(--sans);font-weight:600;color:var(--ink);font-size:1.12rem;line-height:1.35;letter-spacing:-.01em}
+.kicker{display:block;font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--o);margin-bottom:18px}
+.lead{font-size:1.14rem;line-height:1.7;color:var(--body)}
+.small{font-size:.875rem}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:52px;padding:0 26px;border-radius:999px;font-weight:600;font-size:.96rem;letter-spacing:-.005em;transition:background .2s,color .2s,border-color .2s,transform .2s,box-shadow .2s;white-space:nowrap}
+.btn-o{background:var(--o);color:#fff;box-shadow:0 8px 20px -8px rgba(226,88,11,.6)}
+.btn-o:hover{background:var(--o-d);transform:translateY(-1px)}
+.btn-line{border:1.5px solid var(--line-2);color:var(--ink);background:#fff}
+.btn-line:hover{border-color:var(--ink)}
+.btn-sm{height:42px;padding:0 18px;font-size:.88rem}
+.btn:disabled{opacity:.45;cursor:not-allowed;transform:none;box-shadow:none}
+.link{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--o)}
+.link:hover{gap:12px}
+.link{transition:gap .2s}
+
+/* Top bar + header */
+.topbar{background:var(--ink);color:#D9D2CB;font-size:.82rem}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;height:40px;gap:24px}
+.topbar span,.topbar a{display:inline-flex;align-items:center;gap:8px}
+.topbar .ic{width:15px;height:15px;color:var(--o-200)}
+.topbar .grp{display:flex;gap:28px}
+.topbar a:hover{color:#fff}
+header.nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:saturate(180%) blur(14px);-webkit-backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid transparent;transition:border-color .25s}
+header.nav.stuck{border-bottom-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:24px}
+.logo{display:flex;flex-direction:column;line-height:1.1}
+.logo b{font-family:var(--serif);font-weight:500;font-size:1.32rem;color:var(--ink);letter-spacing:-.015em}
+.logo b i{color:var(--o);font-style:normal}
+.logo small{font-size:.74rem;color:var(--muted);letter-spacing:.06em;text-transform:uppercase;margin-top:3px}
+.menu{display:flex;align-items:center;gap:34px;list-style:none}
+.menu a{font-size:.94rem;font-weight:500;color:var(--ink-2);position:relative;padding:6px 0}
+.menu a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1.5px;background:var(--o);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.menu a:not(.btn):hover::after{transform:scaleX(1)}
+.menu .btn{color:#fff;padding:0 22px}
+.burger{display:none;width:44px;height:44px;border-radius:12px;align-items:center;justify-content:center;color:var(--ink)}
+.burger .ic{width:24px;height:24px}
+
+/* Hero */
+.hero{position:relative;padding:72px 0 96px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:72px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 10px;border-radius:999px;background:var(--o-50);border:1px solid var(--o-100);color:var(--o-d);font-size:.84rem;font-weight:600;margin-bottom:28px}
+.dot{width:8px;height:8px;border-radius:50%;background:#1F9D55;box-shadow:0 0 0 4px rgba(31,157,85,.15)}
+.hero .lead{max-width:540px;margin:26px 0 36px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:flex;gap:0;margin-top:52px;padding-top:28px;border-top:1px solid var(--line)}
+.fact{flex:1;padding-right:20px}
+.fact+.fact{padding-left:24px;border-left:1px solid var(--line)}
+.fact b{display:block;font-family:var(--serif);font-weight:450;font-size:2.2rem;color:var(--ink);line-height:1;letter-spacing:-.02em}
+.fact b sup{font-size:1.1rem;color:var(--o);vertical-align:top;margin-left:2px}
+.fact span{display:block;font-size:.86rem;color:var(--muted);margin-top:8px;line-height:1.4}
+
+.portrait{position:relative;justify-self:end;width:100%;max-width:460px}
+.portrait::before{content:"";position:absolute;inset:36px -24px -24px 36px;border-radius:var(--r-lg);background:var(--o);z-index:0}
+.photo{position:relative;z-index:1;border-radius:var(--r-lg);overflow:hidden;background:linear-gradient(160deg,#F3ECE5 0%,#E7DDD3 100%);aspect-ratio:4/5}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo .ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:#A99D92;text-align:center;padding:24px}
+.photo .ph .ic{width:56px;height:56px;stroke-width:1.2}
+.photo .ph small{font-size:.8rem;letter-spacing:.04em}
+.photo.has-img .ph{display:none}
+.float{position:absolute;z-index:2;background:#fff;border-radius:var(--r);box-shadow:var(--shadow);padding:16px 18px;display:flex;gap:14px;align-items:center}
+.float .bub{width:42px;height:42px;border-radius:12px;background:var(--o-50);color:var(--o);display:grid;place-items:center;flex-shrink:0}
+.float small{display:block;font-size:.74rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;font-weight:600}
+.float b{display:block;color:var(--ink);font-weight:600;font-size:.96rem;line-height:1.3}
+.float.next{left:-44px;bottom:56px}
+.float.cred{right:-12px;top:28px;padding:12px 16px}
+
+/* Logos strip */
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--cream)}
+.strip .wrap{display:grid;grid-template-columns:auto 1fr;gap:20px 40px;align-items:center;padding-top:28px;padding-bottom:28px}
+.strip .lbl{font-size:.76rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.marks{display:flex;flex-wrap:wrap;gap:12px 40px;align-items:center}
+.marks span{font-family:var(--serif);font-size:1.12rem;color:#776D64;font-weight:450;letter-spacing:-.01em}
+
+/* Sections */
+section.sec{padding:120px 0}
+.sec.cream{background:var(--cream)}
+.head{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-bottom:64px}
+.head p{max-width:500px;justify-self:end}
+
+/* About */
+.about{display:grid;grid-template-columns:.95fr 1.05fr;gap:88px;align-items:center}
+.about .photo{aspect-ratio:5/6}
+.about-media{position:relative}
+.about-media .quote-card{position:absolute;right:-32px;bottom:-32px;z-index:2;max-width:300px;background:var(--o);color:#fff;border-radius:var(--r);padding:26px 26px 22px}
+.quote-card p{font-family:var(--serif);font-style:italic;font-size:1.3rem;line-height:1.35;font-weight:400}
+.quote-card small{display:block;margin-top:12px;font-size:.8rem;opacity:.85}
+.about-copy p+p{margin-top:18px}
+.creds{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:36px;border-top:1px solid var(--line)}
+.cred{display:flex;gap:14px;padding:20px 0;border-bottom:1px solid var(--line)}
+.cred:nth-child(odd){padding-right:20px}
+.cred:nth-child(even){padding-left:20px;border-left:1px solid var(--line)}
+.cred .ic{color:var(--o);margin-top:2px}
+.cred b{display:block;color:var(--ink);font-weight:600;font-size:.95rem;line-height:1.35}
+.cred span{font-size:.86rem;color:var(--muted)}
+
+/* Services */
+.svc{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;align-items:start}
+.svc-intro{position:sticky;top:120px}
+.svc-intro .lead{margin:22px 0 32px}
+.svc-list{border-top:1px solid var(--line-2)}
+.svc-item{display:grid;grid-template-columns:64px 1fr 28px;gap:20px;padding:34px 0;border-bottom:1px solid var(--line-2);align-items:start;transition:padding .25s}
+.svc-item:hover{padding-left:10px}
+.svc-num{font-family:var(--serif);font-size:1.05rem;color:var(--o);padding-top:3px}
+.svc-item h3{font-family:var(--serif);font-weight:450;font-size:1.65rem;color:var(--ink);letter-spacing:-.015em;line-height:1.2;margin-bottom:10px}
+.svc-item p{max-width:520px}
+.topics{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.topics span{font-size:.8rem;padding:5px 12px;border-radius:999px;background:var(--cream);border:1px solid var(--line);color:var(--ink-2)}
+.svc-item .arrow{color:var(--line-2);margin-top:6px;transition:color .25s,transform .25s}
+.svc-item:hover .arrow{color:var(--o);transform:translateX(4px)}
+
+/* Approach */
+.approach{background:var(--ink);color:#CFC7C0;position:relative;overflow:hidden}
+.approach .h2{color:#fff}
+.approach .kicker{color:var(--o-200)}
+.approach .head p{color:#B4ABA3}
+.methods{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid #3A332D}
+.method{padding:40px 36px 8px 0}
+.method+.method{padding-left:36px;border-left:1px solid #3A332D}
+.method .n{font-family:var(--serif);font-size:3.4rem;line-height:1;color:var(--o);font-weight:350;margin-bottom:24px;display:block}
+.method h3{color:#fff;font-size:1.18rem;font-weight:600;margin-bottom:10px}
+.method p{font-size:.95rem;color:#B4ABA3}
+.practical{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:72px}
+.prac{background:#25201C;border:1px solid #352E28;border-radius:var(--r);padding:24px}
+.prac .ic{color:var(--o-200);margin-bottom:16px}
+.prac b{display:block;color:#fff;font-weight:600;margin-bottom:6px}
+.prac p{font-size:.88rem;color:#B4ABA3;line-height:1.55}
+
+/* Booking */
+.booking{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:start}
+.bk-card{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow);overflow:hidden}
+.bk-step{padding:30px 32px;border-bottom:1px solid var(--line)}
+.bk-step:last-child{border-bottom:0}
+.step-h{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:20px}
+.step-h h3{display:flex;align-items:center;gap:12px;font-size:1.05rem;font-weight:600;color:var(--ink)}
+.step-h h3 i{font-style:normal;width:28px;height:28px;border-radius:50%;background:var(--ink);color:#fff;font-size:.82rem;display:grid;place-items:center}
+.step-h .tz{font-size:.8rem;color:var(--muted)}
+.days-wrap{position:relative}
+.days{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 8px;scrollbar-width:thin}
+.days::-webkit-scrollbar{height:6px}.days::-webkit-scrollbar-thumb{background:var(--line-2);border-radius:6px}
+.day{flex:0 0 84px;scroll-snap-align:start;border:1.5px solid var(--line);border-radius:14px;padding:12px 6px 10px;text-align:center;transition:.2s;background:#fff}
+.day:hover:not(:disabled){border-color:var(--o-200)}
+.day .wd{display:block;font-size:.74rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.day .dn{display:block;font-family:var(--serif);font-size:1.7rem;color:var(--ink);line-height:1.15;margin:2px 0}
+.day .mo{display:block;font-size:.76rem;color:var(--muted)}
+.day .fr{display:block;margin-top:8px;font-size:.72rem;font-weight:600;color:#1F9D55}
+.day.full .fr{color:var(--muted)}
+.day:disabled{opacity:.5;cursor:not-allowed;background:var(--cream)}
+.day.on{border-color:var(--o);background:var(--o);}
+.day.on .wd,.day.on .dn,.day.on .mo,.day.on .fr{color:#fff}
+.day-nav{display:flex;gap:8px}
+.day-nav button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line-2);display:grid;place-items:center;color:var(--ink);transition:.2s}
+.day-nav button:hover{border-color:var(--ink)}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.slot{height:52px;border-radius:12px;border:1.5px solid var(--line-2);font-weight:600;font-size:.95rem;color:var(--ink);background:#fff;transition:.15s;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.15}
+.slot:hover:not(:disabled){border-color:var(--o);color:var(--o)}
+.slot small{font-size:.68rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.slot.booked{background:repeating-linear-gradient(-45deg,#F6F2EE,#F6F2EE 6px,#FBF8F4 6px,#FBF8F4 12px);border-color:var(--line);color:#B3AAA2;cursor:not-allowed}
+.slot.booked span{text-decoration:line-through}
+.slot.past{background:var(--cream);border-color:var(--line);color:#C2BAB2;cursor:not-allowed}
+.slot.on,.slot.on:hover:not(:disabled){background:var(--o);border-color:var(--o);color:#fff}
+.legend{display:flex;gap:20px;flex-wrap:wrap;margin-top:18px;font-size:.82rem;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend i{width:14px;height:14px;border-radius:4px;border:1.5px solid var(--line-2);display:inline-block}
+.legend i.b{background:repeating-linear-gradient(-45deg,#EEE7E0,#EEE7E0 3px,#FBF8F4 3px,#FBF8F4 6px);border-color:var(--line)}
+.legend i.s{background:var(--o);border-color:var(--o)}
+.empty-day{padding:28px;text-align:center;color:var(--muted);border:1.5px dashed var(--line-2);border-radius:14px}
+.f-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.f-grid .full{grid-column:1/-1}
+label{display:block;font-size:.84rem;font-weight:600;color:var(--ink);margin-bottom:7px}
+.in,.sel,textarea{width:100%;height:50px;border:1.5px solid var(--line-2);border-radius:12px;padding:0 15px;font:inherit;font-size:.95rem;color:var(--ink);background:#fff;transition:border-color .2s,box-shadow .2s}
+textarea{height:auto;min-height:96px;padding:13px 15px;resize:vertical;line-height:1.5}
+.in:focus,.sel:focus,textarea:focus{outline:none;border-color:var(--o);box-shadow:0 0 0 4px var(--o-50)}
+.sel{appearance:none;-webkit-appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%238C847D' stroke-width='1.8' stroke-linecap='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 15px center;padding-right:40px;cursor:pointer}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label{margin:0;height:50px;border:1.5px solid var(--line-2);border-radius:12px;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:500;font-size:.9rem;color:var(--ink-2);cursor:pointer;transition:.15s}
+.seg input:checked+label{border-color:var(--o);background:var(--o-50);color:var(--o-d);font-weight:600}
+.seg input:focus-visible+label{box-shadow:0 0 0 4px var(--o-50)}
+.hp{position:absolute;left:-9999px}
+.note{font-size:.86rem;padding:12px 16px;border-radius:12px;margin-top:16px}
+.note.err{background:#FDEEEC;color:#B42318}
+.note.ok{background:#EAF7EF;color:#146C3B}
+.note.info{background:var(--o-50);color:var(--o-d)}
+.summary{position:sticky;top:104px;background:var(--cream);border:1px solid var(--line);border-radius:var(--r-lg);padding:28px}
+.summary h3{font-family:var(--serif);font-weight:450;font-size:1.45rem;color:var(--ink);margin-bottom:20px}
+.sum-row{display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--line-2)}
+.sum-row .ic{color:var(--o);margin-top:2px}
+.sum-row small{display:block;font-size:.74rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600}
+.sum-row b{display:block;color:var(--ink);font-weight:600;font-size:.95rem;line-height:1.4}
+.sum-row b.ph{color:#B3AAA2;font-weight:500}
+.summary .btn{width:100%;margin-top:22px}
+.summary .fine{font-size:.8rem;color:var(--muted);margin-top:16px;line-height:1.55}
+.done{text-align:center;padding:56px 32px}
+.done .badge{width:68px;height:68px;border-radius:50%;background:#EAF7EF;color:#1F9D55;display:grid;place-items:center;margin:0 auto 22px}
+.done .badge .ic{width:32px;height:32px;stroke-width:2}
+.done h3{font-family:var(--serif);font-weight:450;font-size:1.9rem;color:var(--ink);margin-bottom:10px}
+.done p{max-width:440px;margin:0 auto 26px}
+.done .btn{margin:0 6px 10px}
+
+/* Publications */
+.feat{display:grid;grid-template-columns:1.2fr .8fr;gap:0;border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--o-100);margin-bottom:56px}
+.feat-main{background:var(--o-50);padding:44px}
+.feat-main .tagline{display:flex;gap:12px;align-items:center;font-size:.8rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--o-d);margin-bottom:20px}
+.feat-main h3{font-family:var(--serif);font-weight:450;font-size:clamp(1.6rem,2.6vw,2.2rem);color:var(--ink);line-height:1.15;letter-spacing:-.015em;margin-bottom:18px}
+.feat-main p{color:var(--ink-2)}
+.feat-side{background:var(--o);color:#fff;padding:44px;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.feat-side b{font-family:var(--serif);font-weight:400;font-size:4rem;line-height:1;letter-spacing:-.03em}
+.feat-side p{color:#FFE5D3;font-size:.96rem}
+.feat-side .outlets{font-size:.86rem;color:#FFE5D3;border-top:1px solid rgba(255,255,255,.25);padding-top:18px}
+.toolbar{display:grid;grid-template-columns:1fr 220px 160px;gap:12px;margin-bottom:16px}
+.search{position:relative}
+.search .ic{position:absolute;left:16px;top:50%;transform:translateY(-50%);color:var(--muted)}
+.search .in{padding-left:46px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:28px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex-shrink:0;height:36px;padding:0 15px;border-radius:999px;border:1px solid var(--line-2);font-size:.85rem;font-weight:500;color:var(--ink-2);background:#fff;transition:.15s}
+.chip:hover{border-color:var(--ink)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.res{display:flex;justify-content:space-between;font-size:.85rem;color:var(--muted);padding-bottom:14px;border-bottom:1.5px solid var(--ink)}
+.rows{list-style:none}
+.prow{display:grid;grid-template-columns:72px 1fr auto;gap:24px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}
+.prow .yr{font-family:var(--serif);font-size:1.15rem;color:var(--muted)}
+.prow h4{font-size:1.04rem;font-weight:600;color:var(--ink);line-height:1.4;letter-spacing:-.005em}
+.prow h4 a:hover{color:var(--o)}
+.prow .meta{display:flex;align-items:center;gap:8px;font-size:.85rem;color:var(--muted);margin-top:4px}
+.prow .meta .ic{width:15px;height:15px}
+.prow .sum{font-size:.9rem;margin-top:6px}
+.tag{font-size:.76rem;font-weight:600;color:var(--o-d);background:var(--o-50);border:1px solid var(--o-100);padding:5px 11px;border-radius:999px;white-space:nowrap}
+.none{padding:56px 0;text-align:center;color:var(--muted)}
+.pager{display:flex;justify-content:center;align-items:center;gap:6px;margin-top:40px;flex-wrap:wrap}
+.pg{min-width:42px;height:42px;padding:0 12px;border-radius:12px;border:1px solid var(--line-2);font-weight:500;font-size:.92rem;color:var(--ink);background:#fff;display:inline-grid;place-items:center;transition:.15s}
+.pg:hover:not(:disabled){border-color:var(--ink)}
+.pg.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.pg:disabled{opacity:.35;cursor:default}
+.gap{padding:0 6px;color:var(--muted)}
+.manage{display:flex;justify-content:center;margin-top:28px}
+.manage button{display:inline-flex;align-items:center;gap:8px;font-size:.84rem;color:var(--muted)}
+.manage button:hover{color:var(--o)}
+
+/* Contact */
+.contact{position:relative;border-radius:var(--r-lg);overflow:hidden;min-height:560px;background:#EFE9E3;border:1px solid var(--line)}
+.contact iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.25) contrast(1.02)}
+.map-fallback{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#A99D92;gap:10px}
+.c-card{position:relative;z-index:2;margin:28px;width:400px;max-width:calc(100% - 56px);background:#fff;border-radius:var(--r);box-shadow:0 24px 60px -20px rgba(27,23,20,.35);padding:32px}
+.c-card h3{font-family:var(--serif);font-weight:450;font-size:1.6rem;color:var(--ink);margin-bottom:6px}
+.c-card > p{font-size:.9rem;margin-bottom:12px}
+.c-row{display:flex;gap:14px;padding:15px 0;border-top:1px solid var(--line)}
+a.c-row:hover b{color:var(--o)}
+.c-row .bub{width:40px;height:40px;border-radius:12px;background:var(--o-50);color:var(--o);display:grid;place-items:center;flex-shrink:0}
+.c-row small{display:block;font-size:.74rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600}
+.c-row b{display:block;color:var(--ink);font-weight:600;font-size:.96rem;transition:color .15s;word-break:break-word}
+.c-row span{display:block;font-size:.84rem;color:var(--muted)}
+.c-actions{display:flex;gap:10px;margin-top:18px}
+.c-actions .btn{flex:1;height:46px;padding:0 14px;font-size:.88rem}
+
+/* Footer */
+footer{background:var(--ink);color:#A79E96;padding:72px 0 32px;margin-top:120px}
+.f-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;padding-bottom:48px;border-bottom:1px solid #3A332D}
+footer .logo b{color:#fff}
+footer p{font-size:.9rem;margin-top:16px;max-width:300px}
+footer h4{color:#fff;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600;margin-bottom:16px}
+footer ul{list-style:none;display:grid;gap:10px;font-size:.92rem}
+footer ul a:hover{color:#fff}
+.f-bot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:26px;font-size:.84rem}
+
+/* Mobile sticky CTA */
+.mcta{display:none}
+
+/* Modal */
+.modal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(27,23,20,.5);backdrop-filter:blur(4px)}
+.modal.open{display:flex}
+.m-box{background:#fff;border-radius:var(--r-lg);width:100%;max-width:640px;max-height:90vh;overflow:auto;padding:32px;position:relative}
+.m-x{position:absolute;right:16px;top:16px;width:38px;height:38px;border-radius:10px;display:grid;place-items:center;color:var(--muted)}
+.m-x:hover{background:var(--cream);color:var(--ink)}
+.m-box h3{font-family:var(--serif);font-weight:450;font-size:1.6rem;color:var(--ink);margin-bottom:6px}
+.m-box .sub{font-size:.92rem;margin-bottom:22px}
+.tabs{display:flex;gap:24px;border-bottom:1px solid var(--line);margin:18px 0 22px}
+.tab{padding:10px 0;font-weight:600;font-size:.92rem;color:var(--muted);border-bottom:2px solid transparent;margin-bottom:-1px}
+.tab.on{color:var(--o);border-bottom-color:var(--o)}
+.stack{display:grid;gap:14px}
+.list{display:grid;gap:8px;max-height:400px;overflow:auto}
+.li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;font-size:.88rem}
+.li b{color:var(--ink);font-weight:600;display:block}
+.li small{color:var(--muted);display:block;line-height:1.45}
+.li .acts{display:flex;gap:6px;flex-shrink:0}
+.ib{height:34px;padding:0 10px;border-radius:9px;border:1px solid var(--line-2);display:inline-flex;align-items:center;gap:6px;font-size:.8rem;font-weight:600;color:var(--ink-2)}
+.ib:hover{border-color:var(--ink)}
+.ib.red:hover{border-color:#B42318;color:#B42318}
+.st{font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;border-radius:6px;margin-left:6px}
+.st.pending{background:var(--o-50);color:var(--o-d)}
+.st.confirmed{background:#EAF7EF;color:#146C3B}
+.st.cancelled{background:#F2F0EE;color:var(--muted)}
+
+/* Reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv.seen{opacity:1;transform:none}
+
+/* Responsive */
+@media (max-width:1080px){
+  .hero-grid{grid-template-columns:1fr 1fr;gap:48px}
+  .float.next{left:-16px}
+  .booking{grid-template-columns:1fr}
+  .summary{position:static}
+  .practical{grid-template-columns:1fr 1fr}
+  .f-top{grid-template-columns:1fr 1fr}
+}
+@media (max-width:900px){
+  .topbar .hide-md{display:none}
+  .menu{position:fixed;top:116px;left:0;right:0;bottom:0;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:12px 28px 32px;opacity:0;transform:translateY(-10px);visibility:hidden;transition:opacity .25s,transform .25s,visibility .25s;overflow:auto}
+  header.nav.stuck .menu,.menu.top0{top:76px}
+  .menu.open{opacity:1;transform:none;visibility:visible}
+  .menu li a:not(.btn){display:block;padding:18px 0;border-bottom:1px solid var(--line);font-size:1.15rem;font-family:var(--serif);color:var(--ink)}
+  .menu li a:not(.btn)::after{display:none}
+  .menu li:last-child{margin-top:24px}
+  .menu .btn{width:100%}
+  .burger{display:inline-flex}
+  .hero{padding:48px 0 72px}
+  .hero-grid,.about,.svc,.head{grid-template-columns:1fr}
+  .hero-grid{gap:56px}
+  .portrait{justify-self:center;max-width:420px;margin-right:24px}
+  .head{gap:18px;margin-bottom:44px}
+  .head p{justify-self:start}
+  .about{gap:72px}
+  .about-media{max-width:460px;margin-right:32px}
+  .svc{gap:40px}
+  .svc-intro{position:static}
+  .methods{grid-template-columns:1fr}
+  .method,.method+.method{padding:32px 0;border-left:0;border-bottom:1px solid #3A332D}
+  .feat{grid-template-columns:1fr}
+  .strip .wrap{grid-template-columns:1fr;gap:12px}
+}
+@media (max-width:640px){
+  body{font-size:15.5px}
+  .wrap{padding:0 20px}
+  .topbar{display:none}
+  .menu{top:76px}
+  section.sec{padding:84px 0}
+  .facts{flex-wrap:wrap}
+  .fact b{font-size:1.8rem}
+  .fact+.fact{padding-left:16px}
+  .fact{padding-right:12px}
+  .float.next{left:-8px;bottom:24px;padding:12px 14px}
+  .float.cred{display:none}
+  .portrait::before{inset:24px -16px -16px 24px}
+  .about-media .quote-card{right:-16px;bottom:-40px;max-width:260px;padding:20px}
+  .quote-card p{font-size:1.1rem}
+  .creds{grid-template-columns:1fr}
+  .cred:nth-child(even){padding-left:0;border-left:0}
+  .svc-item{grid-template-columns:40px 1fr;padding:28px 0}
+  .svc-item .arrow{display:none}
+  .svc-item h3{font-size:1.4rem}
+  .practical{grid-template-columns:1fr}
+  .bk-step{padding:24px 20px}
+  .step-h{flex-wrap:wrap;gap:8px}
+  .step-h .tz{width:100%;order:3}
+  .step-h h3{white-space:nowrap}
+  .slots{grid-template-columns:repeat(3,1fr)}
+  .f-grid{grid-template-columns:1fr}
+  .seg{grid-template-columns:1fr}
+  .day{flex-basis:76px}
+  .feat-main,.feat-side{padding:30px 24px}
+  .toolbar{grid-template-columns:1fr 1fr}
+  .toolbar .search{grid-column:1/-1}
+  .prow{grid-template-columns:1fr;gap:8px;padding:20px 0}
+  .prow .yr{font-size:.95rem}
+  .prow .tag{justify-self:start}
+  .contact{min-height:auto;display:flex;flex-direction:column}
+  .contact iframe{position:relative;height:300px;order:2}
+  .map-fallback{display:none}
+  .c-card{margin:0;width:100%;max-width:none;border-radius:0;box-shadow:none;order:1}
+  .f-top{grid-template-columns:1fr}
+  footer{margin-top:84px;padding-bottom:110px}
+  .mcta{display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:70;gap:8px;background:#fff;padding:8px;border-radius:999px;box-shadow:0 12px 32px -8px rgba(27,23,20,.3);border:1px solid var(--line);transform:translateY(140%);transition:transform .3s}
+  .mcta.show{transform:none}
+  .mcta .btn{flex:1;height:46px;font-size:.9rem;padding:0 12px}
+  .mcta .call{flex:0 0 46px;padding:0;border:1.5px solid var(--line-2);color:var(--ink);background:#fff;box-shadow:none}
+  .m-box{padding:24px 20px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+.reader .m-box{max-width:780px;padding:48px 44px}
+.reader h3{font-family:var(--serif);font-weight:450;font-size:clamp(1.5rem,3vw,2rem);color:var(--ink);line-height:1.2;margin:0 40px 20px 0}
+.art h4{font-size:1rem;color:var(--ink);margin:20px 0 8px;line-height:1.45}
+.art p,.art ul,.art ol{margin:0 0 14px}
+.art ul,.art ol{padding-left:22px;list-style:revert}
+.art a,.more a{color:var(--o-d);text-decoration:underline;overflow-wrap:anywhere}
+.more{margin-top:24px;border-top:1px solid var(--line);padding-top:16px}
+.more summary{cursor:pointer;font-weight:600;color:var(--ink)}
+.more p{margin-top:12px}
+@media(max-width:600px){.reader .m-box{padding:40px 20px 24px}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="arrow-up" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="chat" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.5 8.5 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 1 1 21 11.5z"/></symbol>
+  <symbol id="user" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+  <symbol id="cal-check" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"/></symbol>
+  <symbol id="cap" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></symbol>
+  <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+  <symbol id="pen" viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></symbol>
+  <symbol id="video" viewBox="0 0 24 24"><path d="m23 7-7 5 7 5z"/><rect x="1" y="5" width="15" height="14" rx="2"/></symbol>
+  <symbol id="card" viewBox="0 0 24 24"><rect x="1" y="4" width="22" height="16" rx="2"/><path d="M1 10h22"/></symbol>
+  <symbol id="rotate" viewBox="0 0 24 24"><path d="M1 4v6h6"/><path d="M3.5 15a9 9 0 1 0 2.1-9.4L1 10"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></symbol>
+  <symbol id="news" viewBox="0 0 24 24"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8M15 18h-5M10 6h8v4h-8z"/></symbol>
+  <symbol id="left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2m3 0v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="nav" viewBox="0 0 24 24"><path d="m3 11 19-9-9 19-2-8z"/></symbol>
+  <symbol id="camera" viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></symbol>
+</defs></svg>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="grp">
+      <span><svg class="ic"><use href="#pin"/></svg>29 Chapel Road, Nugegoda</span>
+      <span class="hide-md"><svg class="ic"><use href="#clock"/></svg>Tue to Sat, 8:00 to 19:00</span>
+    </div>
+    <div class="grp">
+      <a href="mailto:marcel.deroos@yahoo.com" class="hide-md"><svg class="ic"><use href="#mail"/></svg>marcel.deroos@yahoo.com</a>
+      <a href="tel:+94772310869"><svg class="ic"><use href="#phone"/></svg>+94 77 231 0869</a>
+    </div>
+  </div>
+</div>
+
+<header class="nav" id="hdr">
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="Dr. Marcel de Roos, home"><b>Marcel de Roos<i>.</i></b><small>Psychologist, PhD</small></a>
+    <ul class="menu" id="menu">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#approach">Approach</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#book" class="btn btn-o btn-sm">Book appointment</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><svg class="ic"><use href="#menu"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- 1. HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="rv">
+      <span class="pill"><span class="dot"></span>Accepting new clients in Colombo and online</span>
+      <h1 class="display">Feelings are stronger than the mind. <em>Let's talk about them.</em></h1>
+      <p class="lead">Psychotherapy, couple therapy and coaching with Dr. Marcel de Roos, a Dutch psychologist with more than 30 years of experience, practising in Sri Lanka since 2010.</p>
+      <div class="hero-cta">
+        <a href="#book" class="btn btn-o">Book an appointment <svg class="ic"><use href="#arrow"/></svg></a>
+        <a href="#about" class="btn btn-line">About Dr. de Roos</a>
+      </div>
+      <div class="facts">
+        <div class="fact"><b>30<sup>+</sup></b><span>Years of clinical experience</span></div>
+        <div class="fact"><b id="pubCount">210<sup>+</sup></b><span>Published articles</span></div>
+        <div class="fact"><b>16</b><span>Years practising in Sri Lanka</span></div>
+      </div>
+    </div>
+    <div class="portrait rv">
+      <div class="photo" data-photo>
+        <img src="images/portrait.jpg" alt="Dr. Marcel de Roos, psychologist" loading="eager">
+        <div class="ph"><svg class="ic"><use href="#camera"/></svg><small>Portrait photo<br>images/portrait.jpg</small></div>
+      </div>
+      <div class="float cred"><div class="bub"><svg class="ic"><use href="#cap"/></svg></div><div><small>Credentials</small><b>PhD, the Netherlands</b></div></div>
+      <a href="#book" class="float next"><div class="bub"><svg class="ic"><use href="#cal-check"/></svg></div><div><small>Next available</small><b id="nextSlot">Checking…</b></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- Trust strip -->
+<div class="strip">
+  <div class="wrap">
+    <span class="lbl">Affiliated with</span>
+    <div class="marks"><span>U.S. Embassy Colombo</span><span>UNHCR Sri Lanka</span><span>Workplace Options</span></div>
+    <span class="lbl">Published in</span>
+    <div class="marks"><span>Lanka Woman</span><span>The Sunday Leader</span><span>The Island</span><span>Daily Mirror</span><span>The Nation</span><span>Ceylondigest</span></div>
+  </div>
+</div>
+
+<!-- 2. ABOUT -->
+<section class="sec" id="about">
+  <div class="wrap about">
+    <div class="about-media rv">
+      <div class="photo" data-photo>
+        <img src="images/about.jpg" alt="Portrait of Dr. Marcel de Roos" loading="lazy">
+        <div class="ph"><svg class="ic"><use href="#camera"/></svg><small>Practice or second portrait<br>images/about.jpg</small></div>
+      </div>
+      <div class="quote-card"><p>"Understanding where feelings come from is the first step to changing them."</p><small>Dr. Marcel de Roos</small></div>
+    </div>
+    <div class="about-copy rv">
+      <span class="kicker">About</span>
+      <h2 class="h2">A Dutch psychologist, <em>at home</em> in Sri Lanka.</h2>
+      <p class="lead" style="margin-top:24px">Dr. Marcel de Roos holds a PhD in psychology from the Netherlands and has more than three decades of experience helping people through difficult periods in their lives.</p>
+      <p>He has lived in Sri Lanka for about sixteen years and is married to a Sri Lankan. His general practice in Nugegoda welcomes both Sri Lankan clients and the expatriate community, and his columns on psychology appear regularly in Lanka Woman.</p>
+      <details class="more"><summary>More about the practice</summary>
+        <p>Many of Dr. de Roos's clients are expats and foreigners. Being Dutch himself and married to his Sri Lankan wife Manjula, he can relate to the issues that expats encounter.</p>
+        <p>He works with adults (expat issues, marriage counselling, depression, anxiety, sexual problems, addictions, LGBTQ-related issues, trauma therapy, stress, personal development, giving meaning to your life, building self-esteem, choosing a profession and career advice, social issues and more) and with children (teenager counselling, study-related problems, personal and social issues and more). He also gives onsite individual coaching for CEOs, higher management, entrepreneurs and executives.</p>
+        <p>He is an affiliate psychologist with the United States Embassy in Colombo, for visiting American citizens and Embassy staff, and conducts psychological assessments of US citizens on behalf of the U.S. Social Security Administration. He is also affiliated with UNHCR Sri Lanka, for refugees until their resettlement abroad, and with <a href="http://www.workplaceoptions.com" target="_blank" rel="noopener">Workplace Options</a>, providing Employee Assistance Program services for employees and family members.</p>
+        <p>Confidentiality is most important. What is said in therapy is very private and it stays private. An interesting <a href="http://www.youtube.com/watch?v=g-i6QMvIAA0" target="_blank" rel="noopener">video about psychotherapy</a> comes from the School of Life.</p>
+      </details>
+      <div class="creds">
+        <div class="cred"><svg class="ic"><use href="#cap"/></svg><div><b>PhD in Psychology</b><span>The Netherlands</span></div></div>
+        <div class="cred"><svg class="ic"><use href="#globe"/></svg><div><b>Expat and local clients</b><span>Sessions in English</span></div></div>
+        <div class="cred"><svg class="ic"><use href="#shield"/></svg><div><b>Trusted provider</b><span>U.S. Embassy, UNHCR, Workplace Options</span></div></div>
+        <div class="cred"><svg class="ic"><use href="#pen"/></svg><div><b>Columnist since 2010</b><span>Lanka Woman and national press</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. SERVICES -->
+<section class="sec cream" id="services">
+  <div class="wrap svc">
+    <div class="svc-intro rv">
+      <span class="kicker">Services</span>
+      <h2 class="h2">Support for <em>every stage</em> of life.</h2>
+      <p class="lead">Therapy is tailored to the person, not to a diagnosis. Sessions take place in Nugegoda or online, wherever you are.</p>
+      <a href="#book" class="btn btn-o">Book a session <svg class="ic"><use href="#arrow"/></svg></a>
+    </div>
+    <div class="svc-list">
+      <article class="svc-item rv"><span class="svc-num">01</span><div><h3>Individual therapy</h3><p>For adults facing emotional difficulties, life transitions or persistent patterns they want to understand.</p><div class="topics"><span>Depression</span><span>Anxiety</span><span>Trauma</span><span>Addiction</span><span>Stress</span><span>Grief</span></div></div><svg class="ic arrow"><use href="#arrow-up"/></svg></article>
+      <article class="svc-item rv"><span class="svc-num">02</span><div><h3>Couple and marriage therapy</h3><p>Rebuilding connection, trust and communication, using emotionally focused couple therapy.</p><div class="topics"><span>Conflict</span><span>Infidelity</span><span>Communication</span><span>Divorce</span></div></div><svg class="ic arrow"><use href="#arrow-up"/></svg></article>
+      <article class="svc-item rv"><span class="svc-num">03</span><div><h3>Children and teenagers</h3><p>A safe place for young people to talk about study, social and personal problems, with guidance for parents.</p><div class="topics"><span>Exam stress</span><span>Bullying</span><span>Self-esteem</span><span>Family issues</span></div></div><svg class="ic arrow"><use href="#arrow-up"/></svg></article>
+      <article class="svc-item rv"><span class="svc-num">04</span><div><h3>Executive coaching</h3><p>Onsite, one-to-one coaching for leaders and professionals, plus organisational consultancy.</p><div class="topics"><span>Leadership</span><span>Career</span><span>Burnout</span><span>Work stress</span></div></div><svg class="ic arrow"><use href="#arrow-up"/></svg></article>
+    </div>
+  </div>
+</section>
+
+<!-- 4. APPROACH -->
+<section class="sec approach" id="approach">
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="kicker">Approach</span><h2 class="h2">Talking first. <em>Understanding the roots.</em></h2></div>
+      <p>Dr. de Roos is critical of medication as a first answer, while acknowledging it can help in some cases. His work focuses on understanding what lies beneath the symptoms.</p>
+    </div>
+    <div class="methods">
+      <div class="method rv"><span class="n">I.</span><h3>Short-term psychodynamic therapy</h3><p>Exploring the feelings and patterns from the past that shape how you feel and act today.</p></div>
+      <div class="method rv"><span class="n">II.</span><h3>Emotionally focused couple therapy</h3><p>Helping partners recognise negative cycles and rebuild a secure emotional bond.</p></div>
+      <div class="method rv"><span class="n">III.</span><h3>Cognitive behavioural elements</h3><p>Practical tools, used selectively where they support the deeper work.</p></div>
+    </div>
+    <details class="more"><summary>Dr. de Roos on medication</summary>
+      <p>Although I am not a big proponent of administering drugs for mental illnesses like depression and anxiety, in some cases it can be useful. Depression has everything to do with FEELING depressed. Since depression is about stuck emotions, it makes sense to treat it from that angle. Psychiatrists and other medical doctors are generally speaking not trained in conducting and understanding research. Psychologists on the other hand, have to undergo a stringent and extensive schooling regarding research (<a href="#article-110">typical differences between psychologists and psychiatrists</a>). Not only plain statistics like multiple regression analysis but more about the art of how to set up proper research studies and how to read them. Research is difficult; you need to have an extremely critical mindset.</p>
+      <p>There exists no "chemical imbalance in the brain" and this and the <a href="#article-17">"serotonin reuptake" story</a> (people are encouraged to believe that depression is caused by a deficiency of serotonin as in the analogy with diabetes and insulin) are just clever marketing concoctions of the pharmaceutical industry, there is no scientific medical proof. In July 2022 <a href="https://www.nature.com/articles/s41380-022-01661-0" target="_blank" rel="noopener">an article</a> by the British psychiatrists Joanna Moncrieff and Mark Horowitz debunked the story that depression is the result of a disturbance of the serotonin balance in the brain.</p>
+      <p>We know for some twenty years that antidepressants do not outperform placebo (see for example <a href="http://www.joannamoncrieff.com" target="_blank" rel="noopener">www.joannamoncrieff.com</a> and Kirsch, 1998). On top of that antidepressants have a whole list of (possible) side-effects, of which weight gain and sexual dysfunctions (not a pleasant thing when you're already depressed) are the most common ones; for both genders for example reduced libido and delayed or blocked orgasm and for men difficulty in having an erection. With extreme rare illnesses like <a href="#article-111">bipolar depression</a> (if correctly diagnosed!) and schizophrenia medication is paramount. As I always tell my clients, whenever they want to stop with medication it's very important to do this under medical supervision. The American psychiatrist Dr. Peter Breggin (<a href="http://www.breggin.com" target="_blank" rel="noopener">www.breggin.com</a>) writes critical articles about psychiatric drugs, shock therapy, and other topics.</p>
+    </details>
+    <div class="practical">
+      <div class="prac rv"><svg class="ic"><use href="#video"/></svg><b>In person or online</b><p>At the practice, or by phone, WhatsApp, Zoom or FaceTime.</p></div>
+      <div class="prac rv"><svg class="ic"><use href="#clock"/></svg><b>Tuesday to Saturday</b><p>8:00 am to 7:00 pm. Closed Sunday and Monday.</p></div>
+      <div class="prac rv"><svg class="ic"><use href="#card"/></svg><b>Payment</b><p>Cash, cheque or bank transfer. Often reimbursable by health insurance.</p></div>
+      <div class="prac rv"><svg class="ic"><use href="#rotate"/></svg><b>Cancellation</b><p>Please cancel at least 24 hours ahead, otherwise the full fee applies.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. BOOKING -->
+<section class="sec" id="book">
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="kicker">Appointments</span><h2 class="h2">Book your <em>session</em>.</h2></div>
+      <p>Choose a free time below. Slots already taken are marked as booked. Dr. de Roos will confirm your appointment by phone or email.</p>
+    </div>
+
+    <div class="booking">
+      <div class="bk-card" id="bkCard">
+        <form id="bkForm" novalidate>
+          <div class="bk-step">
+            <div class="step-h"><h3><i>1</i>Choose a date</h3>
+              <div class="day-nav"><button type="button" id="dPrev" aria-label="Earlier dates"><svg class="ic ic-sm"><use href="#left"/></svg></button><button type="button" id="dNext" aria-label="Later dates"><svg class="ic ic-sm"><use href="#right"/></svg></button></div>
+            </div>
+            <div class="days" id="days" role="listbox" aria-label="Available dates"></div>
+          </div>
+          <div class="bk-step">
+            <div class="step-h"><h3><i>2</i>Choose a time</h3><span class="tz">Sri Lanka time (GMT+5:30), 60-minute sessions</span></div>
+            <div class="slots" id="slots"></div>
+            <div class="legend"><span><i></i>Available</span><span><i class="b"></i>Booked</span><span><i class="s"></i>Your selection</span></div>
+          </div>
+          <div class="bk-step">
+            <div class="step-h"><h3><i>3</i>Your details</h3></div>
+            <div class="f-grid">
+              <div class="full"><label>Session type</label>
+                <div class="seg">
+                  <input type="radio" name="mode" id="m1" value="In person" checked><label for="m1"><svg class="ic ic-sm"><use href="#pin"/></svg>In person</label>
+                  <input type="radio" name="mode" id="m2" value="Online video"><label for="m2"><svg class="ic ic-sm"><use href="#video"/></svg>Online video</label>
+                  <input type="radio" name="mode" id="m3" value="Phone"><label for="m3"><svg class="ic ic-sm"><use href="#phone"/></svg>Phone</label>
+                </div>
+              </div>
+              <div><label for="bName">Full name</label><input class="in" id="bName" autocomplete="name" required maxlength="100"></div>
+              <div><label for="bType">Who is the session for?</label><select class="sel" id="bType"><option>Individual</option><option>Couple</option><option>Child or teenager</option><option>Executive coaching</option></select></div>
+              <div><label for="bEmail">Email</label><input class="in" id="bEmail" type="email" autocomplete="email" required></div>
+              <div><label for="bPhone">Phone or WhatsApp</label><input class="in" id="bPhone" type="tel" autocomplete="tel" required placeholder="+94 7X XXX XXXX"></div>
+              <div class="full"><label for="bNote">Anything you would like to share? <span style="font-weight:400;color:var(--muted)">(optional)</span></label><textarea id="bNote" maxlength="800" placeholder="A few words about what brings you here. This is kept confidential."></textarea></div>
+              <input class="hp" id="bWeb" tabindex="-1" autocomplete="off" aria-hidden="true">
+            </div>
+            <div class="note err" id="bkErr" hidden></div>
+          </div>
+        </form>
+        <div class="done" id="bkDone" hidden>
+          <div class="badge"><svg class="ic"><use href="#check"/></svg></div>
+          <h3>Request received</h3>
+          <p id="doneText"></p>
+          <a class="btn btn-o" id="waSend" target="_blank" rel="noopener"><svg class="ic ic-sm"><use href="#chat"/></svg>Send on WhatsApp</a>
+          <button class="btn btn-line" id="bkAgain">Book another time</button>
+        </div>
+      </div>
+
+      <aside class="summary rv">
+        <h3>Your appointment</h3>
+        <div class="sum-row"><svg class="ic"><use href="#cal"/></svg><div><small>Date and time</small><b id="sWhen" class="ph">Select a date and time</b></div></div>
+        <div class="sum-row"><svg class="ic"><use href="#user"/></svg><div><small>Session</small><b id="sType">Individual, in person</b></div></div>
+        <div class="sum-row"><svg class="ic"><use href="#pin"/></svg><div><small>Location</small><b id="sWhere">29 Chapel Road, Nugegoda</b></div></div>
+        <div class="sum-row"><svg class="ic"><use href="#clock"/></svg><div><small>Duration</small><b>60 minutes</b></div></div>
+        <button class="btn btn-o" id="bkSubmit" form="bkForm" type="submit" disabled>Request appointment</button>
+        <p class="fine">Your request is confirmed personally by Dr. de Roos. Please give at least 24 hours' notice if you need to cancel. Your details are kept strictly confidential.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- 6. PUBLICATIONS -->
+<section class="sec cream" id="publications">
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="kicker">Publications</span><h2 class="h2">Writing on <em>the mind</em>.</h2></div>
+      <p>Columns on psychology, therapy and mental health for Sri Lankan newspapers and magazines, published since 2010.</p>
+    </div>
+
+    <div class="feat rv" id="feat"></div>
+
+    <div class="toolbar">
+      <div class="search"><svg class="ic"><use href="#search"/></svg><input class="in" id="q" type="search" placeholder="Search articles" aria-label="Search articles"></div>
+      <select class="sel" id="cat" aria-label="Topic"></select>
+      <select class="sel" id="yr" aria-label="Year"></select>
+    </div>
+    <div class="chips" id="chips"></div>
+    <div class="res"><span id="resN"></span><span id="resP"></span></div>
+    <ol class="rows" id="rows" aria-live="polite"></ol>
+    <nav class="pager" id="pager" aria-label="Pages"></nav>
+    <div class="manage"><button id="openAdmin"><svg class="ic ic-sm"><use href="#lock"/></svg>Admin</button></div>
+  </div>
+</section>
+
+<!-- 7. CONTACT -->
+<section class="sec" id="contact" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="kicker">Contact</span><h2 class="h2">Visit the <em>practice</em>.</h2></div>
+      <p>Calls during sessions may go unanswered. Dr. de Roos returns calls between appointments, or you can send a WhatsApp message.</p>
+    </div>
+    <div class="contact rv">
+      <div class="map-fallback"><svg class="ic"><use href="#pin"/></svg>29 Chapel Road, Nugegoda</div>
+      <iframe title="Map showing 29 Chapel Road, Nugegoda" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=29+Chapel+Road,+Nugegoda,+Sri+Lanka&z=16&output=embed"></iframe>
+      <div class="c-card">
+        <h3>Dr. Marcel de Roos</h3>
+        <p>Psychologist, PhD</p>
+        <div class="c-row"><div class="bub"><svg class="ic"><use href="#pin"/></svg></div><div><small>Address</small><b>29 Chapel Road, Nugegoda</b><span>Near Nugegoda Junction, Sri Lanka</span></div></div>
+        <a class="c-row" href="tel:+94772310869"><div class="bub"><svg class="ic"><use href="#phone"/></svg></div><div><small>Phone</small><b>+94 77 231 0869</b><span>Local 077 231 0869</span></div></a>
+        <a class="c-row" href="mailto:marcel.deroos@yahoo.com"><div class="bub"><svg class="ic"><use href="#mail"/></svg></div><div><small>Email</small><b>marcel.deroos@yahoo.com</b></div></a>
+        <div class="c-row"><div class="bub"><svg class="ic"><use href="#clock"/></svg></div><div><small>Opening hours</small><b>Tuesday to Saturday</b><span>8:00 am to 7:00 pm</span></div></div>
+        <details class="more" style="margin:0 0 16px"><summary>How to find the practice</summary>
+          <p>It is close to Nugegoda Junction. Coming from High Level Road, at the Nugegoda fly-over, turn into Stanley Tilakaratne Mawatha and drive to Nugegoda Junction (the "Supermarket" is on your right). Turn right into Old Kesbewa Road and take the first lane on your left, Chapel Road. Follow it until you see a children's park on your right and a church on your left. Some twenty metres before the church you will see on your left a notice board "Dr Marcel de Roos". Turn left; it is the first house on the right, with a black gate.</p>
+        </details>
+        <div class="c-actions">
+          <a class="btn btn-o" href="https://www.google.com/maps/dir/?api=1&destination=29+Chapel+Road,+Nugegoda,+Sri+Lanka" target="_blank" rel="noopener"><svg class="ic ic-sm"><use href="#nav"/></svg>Directions</a>
+          <a class="btn btn-line" href="https://wa.me/94772310869" target="_blank" rel="noopener"><svg class="ic ic-sm"><use href="#chat"/></svg>WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <div><a href="#top" class="logo"><b>Marcel de Roos<i>.</i></b><small>Psychologist, PhD</small></a><p>Psychotherapy, couple therapy, counselling and executive coaching in Colombo, Sri Lanka.</p></div>
+      <div><h4>Practice</h4><ul><li>29 Chapel Road</li><li>Nugegoda, Sri Lanka</li><li>Tue to Sat, 8:00 to 19:00</li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="tel:+94772310869">+94 77 231 0869</a></li><li><a href="mailto:marcel.deroos@yahoo.com">marcel.deroos@yahoo.com</a></li><li><a href="https://wa.me/94772310869" target="_blank" rel="noopener">WhatsApp</a></li></ul></div>
+      <div><h4>Explore</h4><ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#book">Book appointment</a></li><li><a href="#publications">Publications</a></li></ul></div>
+    </div>
+    <div class="f-bot"><span>&copy; <span id="yNow"></span> Dr. Marcel de Roos. All rights reserved.</span><span>In an emergency, contact your nearest hospital.</span></div>
+  </div>
+</footer>
+
+<div class="mcta" id="mcta"><a href="tel:+94772310869" class="btn call" aria-label="Call"><svg class="ic"><use href="#phone"/></svg></a><a href="#book" class="btn btn-o">Book appointment</a></div>
+
+<!-- Article reader -->
+<div class="modal reader" id="reader" role="dialog" aria-modal="true" aria-labelledby="rTitle">
+  <div class="m-box">
+    <button class="m-x" id="rClose" aria-label="Close"><svg class="ic"><use href="#x"/></svg></button>
+    <h3 id="rTitle"></h3>
+    <div class="art" id="rBody"></div>
+  </div>
+</div>
+
+<!-- Admin -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="m-box">
+    <button class="m-x" id="mClose" aria-label="Close"><svg class="ic"><use href="#x"/></svg></button>
+    <div id="lockView">
+      <h3 id="mTitle">Admin</h3>
+      <p class="sub">Enter your passcode to manage bookings and publications.</p>
+      <form class="stack" id="lockForm">
+        <div><label for="pass">Passcode</label><input class="in" id="pass" type="password" autocomplete="current-password" required></div>
+        <div class="note err" id="lockErr" hidden></div>
+        <button class="btn btn-o" type="submit"><svg class="ic ic-sm"><use href="#lock"/></svg>Unlock</button>
+      </form>
+    </div>
+    <div id="adminView" hidden>
+      <h3>Admin</h3>
+      <div class="note info" id="modeNote" hidden></div>
+      <div class="tabs"><button class="tab on" data-t="bookings">Bookings</button><button class="tab" data-t="add">Add publication</button><button class="tab" data-t="pubs">Publications</button></div>
+      <div data-p="bookings"><div class="list" id="bkList"></div></div>
+      <form class="stack" id="addForm" data-p="add" hidden>
+        <div><label for="fTitle">Title</label><input class="in" id="fTitle" required maxlength="300"></div>
+        <div class="f-grid"><div><label for="fOutlet">Published in</label><input class="in" id="fOutlet" list="outlets" placeholder="Lanka Woman" maxlength="120"></div><div><label for="fYear">Year</label><input class="in" id="fYear" type="number" min="1990" max="2100"></div></div>
+        <div><label for="fCat">Topic</label><select class="sel" id="fCat"></select></div>
+        <div><label for="fBody">Full article text</label><textarea id="fBody" rows="12" maxlength="100000" placeholder="Paste the whole article here. Leave an empty line between paragraphs."></textarea></div>
+        <div><label for="fUrl">Link (optional)</label><input class="in" id="fUrl" type="url" placeholder="https://"></div>
+        <div><label for="fSum">Short summary (optional)</label><textarea id="fSum" maxlength="600"></textarea></div>
+        <div class="note" id="addNote" hidden></div>
+        <button class="btn btn-o" type="submit"><svg class="ic ic-sm"><use href="#plus"/></svg>Add publication</button>
+      </form>
+      <div data-p="pubs" hidden><input class="in" id="mq" type="search" placeholder="Find a publication" style="margin-bottom:12px"><div class="list" id="pubList"></div></div>
+      <datalist id="outlets"></datalist>
+    </div>
+  </div>
+</div>
+
+<script>
+const FALLBACK = [{"id":219,"title":"Symptoms, mental health labels, and other nonsense","outlet":"","year":null,"category":"DSM-5","url":"","summary":"","order":219},{"id":218,"title":"Listening","outlet":"","year":null,"category":"Emotions","url":"","summary":"","order":218},{"id":217,"title":"Sexual health","outlet":"Lanka Woman","year":2026,"category":"Sexuality","url":"","summary":"","order":217},{"id":216,"title":"Defense mechanisms","outlet":"Lanka Woman","year":2026,"category":"Psychodynamic psychotherapy","url":"","summary":"","order":216},{"id":215,"title":"Procrastination and psychodynamic psychotherapy","outlet":"Lanka Woman","year":2026,"category":"Psychodynamic psychotherapy","url":"","summary":"","order":215},{"id":214,"title":"Resistance and psychodynamic psychotherapy","outlet":"Lanka Woman","year":2026,"category":"Psychodynamic psychotherapy","url":"","summary":"","order":214},{"id":213,"title":"ADHD: misconceptions galore","outlet":"Lanka Woman","year":2026,"category":"ADHD","url":"","summary":"","order":213},{"id":212,"title":"Sexual abuse: many forms but often devastating consequences","outlet":"Lanka Woman","year":2026,"category":"Abuse","url":"","summary":"","order":212},{"id":211,"title":"Diagnosis Disorder Drama","outlet":"Lanka Woman","year":2026,"category":"DSM-5","url":"","summary":"","order":211},{"id":210,"title":"Depression and relapse","outlet":"Lanka Woman","year":2026,"category":"Emotions","url":"","summary":"","order":210},{"id":209,"title":"The art of living: how ancient wisdom can enrich your life","outlet":"Lanka Woman","year":2026,"category":"Spirituality","url":"","summary":"","order":209},{"id":208,"title":"Context matters!","outlet":"Lanka Woman","year":2026,"category":"DSM-5","url":"","summary":"","order":208},{"id":207,"title":"Shame","outlet":"Lanka Woman","year":2026,"category":"Abuse","url":"","summary":"","order":207},{"id":206,"title":"Psychodynamic psychotherapy: the golden road","outlet":"Lanka Woman","year":2025,"category":"Psychodynamic psychotherapy","url":"","summary":"","order":206},{"id":205,"title":"Why do I keep choosing toxic partners?","outlet":"Lanka Woman","year":2025,"category":"Abuse","url":"","summary":"","order":205},{"id":204,"title":"Existential questions: meaningfulness, life and death","outlet":"Lanka Woman","year":2025,"category":"Existential Psychotherapy","url":"","summary":"","order":204},{"id":203,"title":"Weight gain, body image and emotions","outlet":"Lanka Woman","year":2025,"category":"Eating disorders","url":"","summary":"","order":203},{"id":202,"title":"Dream interpretation according to Freud and Jung","outlet":"Lanka Woman","year":2025,"category":"Psychology in general","url":"","summary":"","order":202},{"id":201,"title":"A Psychodynamic perspective","outlet":"Lanka Woman","year":2025,"category":"Borderliners","url":"","summary":"","order":201},{"id":200,"title":"Nietzsche: Optimism, passion and become who you are","outlet":"Lanka Woman","year":2025,"category":"Existential Psychotherapy","url":"","summary":"","order":200},{"id":199,"title":"Obsessive compulsive behaviour","outlet":"Lanka Woman","year":2025,"category":"Addictions","url":"","summary":"","order":199},{"id":198,"title":"Anger: management and dealing with root causes","outlet":"Lanka Woman","year":2025,"category":"Family life","url":"","summary":"","order":198},{"id":197,"title":"The wisdom of Aristotle, still going strong","outlet":"Lanka Woman","year":2025,"category":"Family life","url":"","summary":"","order":197},{"id":196,"title":"Sally Rooney: \"Normal people\"","outlet":"Lanka Woman","year":2025,"category":"Abuse","url":"","summary":"","order":196},{"id":195,"title":"Dating and emotionally unavailable people","outlet":"Lanka Woman","year":2025,"category":"Emotions","url":"","summary":"","order":195},{"id":194,"title":"People-pleasing & boundaries","outlet":"Lanka Woman","year":2024,"category":"Family life","url":"","summary":"","order":194},{"id":193,"title":"Treating traumas, not everyone's expertise","outlet":"Lanka Woman","year":2024,"category":"Borderliners","url":"","summary":"","order":193},{"id":192,"title":"The brevity of life","outlet":"Lanka Woman","year":2024,"category":"Existential Psychotherapy","url":"","summary":"","order":192},{"id":191,"title":"Cognitive behaviour therapy: flawed, ineffective and overrated","outlet":"Lanka Woman","year":2024,"category":"Cognitive Behaviour Therapy","url":"","summary":"","order":191},{"id":190,"title":"Trendy buzzwords: attachment styles","outlet":"Lanka Woman","year":2024,"category":"Child psychology","url":"","summary":"","order":190},{"id":189,"title":"Frans de Waal, a primatologist's view on sex and gender","outlet":"Lanka Woman","year":2024,"category":"Sexuality","url":"","summary":"","order":189},{"id":188,"title":"The art of how NOT to advise","outlet":"Lanka Woman","year":2024,"category":"Emotions","url":"","summary":"","order":188},{"id":187,"title":"Bipolar depression: easily and often misdiagnosed","outlet":"Lanka Woman","year":2024,"category":"Bipolar depression","url":"","summary":"","order":187},{"id":186,"title":"Anxiety: a lady clad in a bright red dress","outlet":"Lanka Woman","year":2024,"category":"Emotions","url":"","summary":"","order":186},{"id":185,"title":"Borderliners and DBT: a questionable approach","outlet":"Lanka Woman","year":2024,"category":"Borderliners","url":"","summary":"","order":185},{"id":184,"title":"Tips for how to support a grieving person","outlet":"Lanka Woman","year":2024,"category":"Emotions","url":"","summary":"","order":184},{"id":183,"title":"Emotions and therapy","outlet":"Ceylondigest","year":null,"category":"Emotions","url":"","summary":"","order":183},{"id":182,"title":"Mental disorders and genes: The trouble with twin studies","outlet":"Lanka Woman","year":2024,"category":"Bipolar depression","url":"","summary":"","order":182},{"id":181,"title":"Brown & Lovely","outlet":"Lanka Woman","year":2023,"category":"Child psychology","url":"","summary":"","order":181},{"id":180,"title":"The law of attraction and other nonsense","outlet":"Lanka Woman","year":2023,"category":"Spirituality","url":"","summary":"","order":180},{"id":179,"title":"Narcissism, as a popular label and in a psychological pathological sense","outlet":"Lanka Woman","year":2023,"category":"Narcissism","url":"","summary":"","order":179},{"id":178,"title":"Anorexia, a myriad of questions","outlet":"Lanka Woman","year":2023,"category":"Eating disorders","url":"","summary":"","order":178},{"id":177,"title":"Cognitive behaviour therapy, a critical review","outlet":"Psychology Quarterly Magazine","year":2023,"category":"Cognitive Behaviour Therapy","url":"","summary":"","order":177},{"id":176,"title":"EMDR, Promising New Method or Purple Hat Therapy?","outlet":"Lanka Woman","year":2023,"category":"Emotions","url":"","summary":"","order":176},{"id":175,"title":"(Short term) Psychodynamic Psychotherapy","outlet":"Lanka Woman","year":2023,"category":"Psychodynamic psychotherapy","url":"","summary":"","order":175},{"id":174,"title":"Some Nietzsche and a bit of Freud & Jung","outlet":"Lanka Woman","year":2023,"category":"Spirituality","url":"","summary":"","order":174},{"id":173,"title":"DSM5, comorbidities and the emotional iceberg","outlet":"Lanka Woman","year":2023,"category":"DSM-5","url":"","summary":"","order":173},{"id":172,"title":"The scourge of bullying","outlet":"Lanka Woman","year":2023,"category":"Abuse","url":"","summary":"","order":172},{"id":171,"title":"The detrimental disorder labels of the DSM5","outlet":"Lanka Woman","year":2023,"category":"DSM-5","url":"","summary":"","order":171},{"id":170,"title":"Trauma and the impact on your body","outlet":"Lanka Woman","year":2023,"category":"Abuse","url":"","summary":"","order":170},{"id":169,"title":"Guilt-tripping and Gaslighting","outlet":"Lanka Woman","year":2023,"category":"Abuse","url":"","summary":"","order":169},{"id":168,"title":"When your house becomes an empty nest","outlet":"Lanka Woman","year":2022,"category":"Family life","url":"","summary":"","order":168},{"id":167,"title":"Infidelity","outlet":"Lanka Woman","year":2022,"category":"Family life","url":"","summary":"","order":167},{"id":166,"title":"Depression, the serotonin myth debunked","outlet":"Lanka Woman, Ceylondigest","year":2022,"category":"Depression","url":"","summary":"","order":166},{"id":165,"title":"The trouble with the DSM-5","outlet":"Ceylondigest","year":null,"category":"DSM-5","url":"","summary":"","order":165},{"id":164,"title":"Borderliners, the real story","outlet":"Lanka Woman","year":2022,"category":"Borderliners","url":"","summary":"","order":164},{"id":163,"title":"Cultivating your Inner Monster","outlet":"Lanka Woman","year":2022,"category":"Emotions","url":"","summary":"","order":163},{"id":162,"title":"Lessons from Epicurus","outlet":"Lanka Woman","year":2022,"category":"Existential Psychotherapy","url":"","summary":"","order":162},{"id":161,"title":"\"Not good enough\"","outlet":"Lanka Woman","year":2022,"category":"Depression","url":"","summary":"","order":161},{"id":160,"title":"Psychological aspects of negotiating","outlet":"Lanka Woman","year":2022,"category":"Business and Organisational Psychology","url":"","summary":"","order":160},{"id":159,"title":"\"Love in a Times of Loneliness\"","outlet":"Lanka Woman","year":2022,"category":"Sexuality","url":"","summary":"","order":159},{"id":158,"title":"The Clitoris","outlet":"Lanka Woman","year":2022,"category":"Sexuality","url":"","summary":"","order":158},{"id":157,"title":"Transference and counter-transference","outlet":"Lanka Woman","year":2022,"category":"Psychodynamic psychotherapy","url":"","summary":"","order":157},{"id":156,"title":"\"ADHD\"","outlet":"Ceylondigest","year":null,"category":"ADHD","url":"","summary":"","order":156},{"id":155,"title":"The serious drawbacks of cognitive behaviour therapy","outlet":"Lanka Woman","year":2022,"category":"Cognitive Behaviour Therapy","url":"","summary":"","order":155},{"id":154,"title":"The Secret and other nonsense about happiness","outlet":"Ceylondigest","year":null,"category":"Positive Psychology","url":"","summary":"","order":154},{"id":153,"title":"Art and wellbeing","outlet":"Lanka Woman","year":2021,"category":"Psychology in general","url":"","summary":"","order":153},{"id":152,"title":"Gaming and other addictions: a psychological way out","outlet":"Ceylondigest, Lanka Woman","year":2021,"category":"Addictions","url":"","summary":"","order":152},{"id":151,"title":"Q's and A's with Dr Marcel: ADHD and The Secret","outlet":"Lanka Woman","year":2021,"category":"ADHD","url":"","summary":"","order":151},{"id":150,"title":"What is a Good Life","outlet":"Lanka Woman","year":2021,"category":"Existential Psychotherapy","url":"","summary":"","order":150},{"id":149,"title":"The double illusion of the DSM","outlet":"Lanka Woman","year":2021,"category":"DSM-5","url":"","summary":"","order":149},{"id":148,"title":"Phases of grief","outlet":"Lanka Woman","year":2021,"category":"Emotions","url":"","summary":"","order":148},{"id":147,"title":"Confidentiality and psychotherapy","outlet":"Lanka Woman","year":2021,"category":"Family life","url":"","summary":"","order":147},{"id":146,"title":"What forms our identity?","outlet":"Lanka Woman","year":2021,"category":"Child psychology","url":"","summary":"","order":146},{"id":145,"title":"How to find the correct psychologist for YOU","outlet":"Lanka Woman","year":2021,"category":"Family life","url":"","summary":"","order":145},{"id":144,"title":"Some notes about gender differences","outlet":"Lanka Woman","year":2021,"category":"Sexuality","url":"","summary":"","order":144},{"id":143,"title":"Psychology and Assessment","outlet":"Lanka Woman","year":2020,"category":"DSM-5","url":"","summary":"","order":143},{"id":142,"title":"How to deal with your Inner Critic","outlet":"Lanka Woman","year":2020,"category":"Depression","url":"","summary":"","order":142},{"id":141,"title":"Sexual abuse of boys","outlet":"Lanka Woman","year":2020,"category":"Abuse","url":"","summary":"","order":141},{"id":140,"title":"Regaining customer's trust","outlet":"TravTalk Middle East","year":2020,"category":"Business and Organisational Psychology","url":"","summary":"","order":140},{"id":139,"title":"Doing things the Sri Lankan way","outlet":"Lanka Woman","year":2020,"category":"Psychology in general","url":"","summary":"","order":139},{"id":138,"title":"Sexual abuse in childhood","outlet":"Lanka Woman","year":2020,"category":"Abuse","url":"","summary":"","order":138},{"id":137,"title":"What makes a relationship / marriage work?","outlet":"Lanka Woman","year":2020,"category":"Family life","url":"","summary":"","order":137},{"id":136,"title":"How to survive like a Stoic in times of corona-virus","outlet":"Lanka Woman","year":2020,"category":"Family life","url":"","summary":"","order":136},{"id":135,"title":"Treatment of Eating disorders","outlet":"Lanka Woman","year":2020,"category":"Eating disorders","url":"","summary":"","order":135},{"id":134,"title":"Why (short term) Psychodynamic Therapy is far superior to CBT","outlet":"Lanka Woman","year":2020,"category":"Psychodynamic psychotherapy","url":"","summary":"","order":134},{"id":133,"title":"There exists no \"evidence based therapies\"","outlet":"Lanka Woman","year":2020,"category":"Psychodynamic psychotherapy","url":"","summary":"","order":133},{"id":132,"title":"Manipulations with antidepressants-research","outlet":"Lanka Woman","year":2019,"category":"Critical evaluations of medication","url":"","summary":"","order":132},{"id":131,"title":"Suicide & nurses and doctors from hell","outlet":"Lanka Woman","year":2019,"category":"Family life","url":"","summary":"","order":131},{"id":130,"title":"Existential Psychotherapy","outlet":"Lanka Woman","year":2019,"category":"Existential Psychotherapy","url":"","summary":"","order":130},{"id":129,"title":"A tribute to Dr Irvin Yalom","outlet":"Lanka Woman","year":2019,"category":"Existential Psychotherapy","url":"","summary":"","order":129},{"id":128,"title":"\"Forgiveness therapy\", a critical assessment","outlet":"Lanka Woman","year":2019,"category":"Forgiveness therapy","url":"","summary":"","order":128},{"id":127,"title":"Grieving","outlet":"Lanka Woman","year":2019,"category":"Emotions","url":"","summary":"","order":127},{"id":126,"title":"Stand by your man, but at what price?","outlet":"Lanka Woman","year":2019,"category":"Family life","url":"","summary":"","order":126},{"id":125,"title":"The fallacy of cognitive behaviour therapy","outlet":"Lanka Woman","year":2019,"category":"Cognitive Behaviour Therapy","url":"","summary":"","order":125},{"id":124,"title":"\"Borderliners\"","outlet":"Lanka Woman","year":2019,"category":"Borderliners","url":"","summary":"","order":124},{"id":123,"title":"How to help a depressed loved one / friend","outlet":"Lanka Woman","year":2019,"category":"Depression","url":"","summary":"","order":123},{"id":122,"title":"Vaginismus","outlet":"Lanka Woman","year":2019,"category":"Sexuality","url":"","summary":"","order":122},{"id":121,"title":"The nonsense of \"Positive Psychology\"","outlet":"Lanka Woman","year":2018,"category":"Positive Psychology","url":"","summary":"","order":121},{"id":120,"title":"Why the development of \"antidepressant\" drugs is stagnating","outlet":"Lanka Woman","year":2018,"category":"Critical evaluations of medication","url":"","summary":"","order":120},{"id":119,"title":"Corporal punishment as a child and subsequent anger issues as an adult","outlet":"Lanka Woman","year":2018,"category":"Abuse","url":"","summary":"","order":119},{"id":118,"title":"Advising versus the art of listening","outlet":"Lanka Woman","year":2018,"category":"Business and Organisational Psychology","url":"","summary":"","order":118},{"id":117,"title":"Psychopaths: charming but utterly selfish and ruthless","outlet":"Lanka Woman","year":2018,"category":"Narcissism","url":"","summary":"","order":117},{"id":116,"title":"Sexual abuse in girl schools in Sri Lanka","outlet":"Lanka Woman","year":2018,"category":"Abuse","url":"","summary":"","order":116},{"id":115,"title":"That unsurprising Cipriani antidepressants study, media headlines and FACTS","outlet":"Lanka Woman","year":2018,"category":"Critical evaluations of medication","url":"","summary":"","order":115},{"id":114,"title":"The State of Affairs, a new perspective on infidelity","outlet":"Lanka Woman","year":2018,"category":"Family life","url":"","summary":"","order":114},{"id":113,"title":"Stop using depression tests as a diagnostic tool","outlet":"Lanka Woman","year":2018,"category":"Depression","url":"","summary":"","order":113},{"id":112,"title":"Gender roles/issues in Sri Lanka","outlet":"Lanka Woman","year":2018,"category":"Sexuality","url":"","summary":"","order":112},{"id":111,"title":"Grossly exaggerated prevalence figures of bipolar depression","outlet":"Lanka Woman","year":2018,"category":"Bipolar depression","url":"","summary":"","order":111},{"id":110,"title":"Differences between psychologists and psychiatrists","outlet":"Lanka Woman","year":2018,"category":"DSM-5","url":"","summary":"","order":110},{"id":109,"title":"Narcissistic partners","outlet":"Lanka Woman","year":2017,"category":"Narcissism","url":"","summary":"","order":109},{"id":108,"title":"Why \"choosing for happiness\" doesn't work","outlet":"Lanka Woman","year":2017,"category":"Depression","url":"","summary":"","order":108},{"id":107,"title":"Online therapy, pros and cons","outlet":"Lanka Woman","year":2017,"category":"Psychology in general","url":"","summary":"","order":107},{"id":106,"title":"A plea for \"unproductive\" daydreaming","outlet":"Lanka Woman","year":2017,"category":"Spirituality","url":"","summary":"","order":106},{"id":105,"title":"Depression, it's not in the brain","outlet":"Lanka Woman","year":2017,"category":"Depression","url":"","summary":"","order":105},{"id":104,"title":"ADHD, conclusions from important recent studies","outlet":"Lanka Woman","year":2017,"category":"ADHD","url":"","summary":"","order":104},{"id":103,"title":"Q's and A's with Dr Marcel: ECT, Alcohol and Anxiety","outlet":"Lanka Woman","year":2017,"category":"Psychology in general","url":"","summary":"","order":103},{"id":102,"title":"Bullying and how to stop it effectively","outlet":"Lanka Woman","year":2017,"category":"Abuse","url":"","summary":"","order":102},{"id":101,"title":"There exists no such thing as a free lunch","outlet":"Lanka Woman","year":2017,"category":"Critical evaluations of medication","url":"","summary":"","order":101},{"id":100,"title":"The end of electroconvulsive treatment (ECT)?","outlet":"Lanka Woman","year":2017,"category":"Electroconvulsive treatment (ECT)","url":"","summary":"","order":100},{"id":99,"title":"Burnout? The broader perspective","outlet":"Lanka Woman","year":2017,"category":"Business and Organisational Psychology","url":"","summary":"","order":99},{"id":98,"title":"Giving meaning to your life","outlet":"Lanka Woman","year":2016,"category":"Spirituality","url":"","summary":"","order":98},{"id":97,"title":"Sexuality: Foreplay","outlet":"Lanka Woman","year":2016,"category":"Sexuality","url":"","summary":"","order":97},{"id":96,"title":"Benefits of psychotherapy","outlet":"Lanka Woman","year":2016,"category":"Cognitive Behaviour Therapy","url":"","summary":"","order":96},{"id":95,"title":"\"Top-teams\"","outlet":"Lanka Woman","year":2016,"category":"Business and Organisational Psychology","url":"","summary":"","order":95},{"id":94,"title":"Male and female sexual fantasies","outlet":"Lanka Woman","year":2016,"category":"Sexuality","url":"","summary":"","order":94},{"id":93,"title":"Effectiveness of psychological interventions","outlet":"Lanka Woman","year":2016,"category":"Psychodynamic psychotherapy","url":"","summary":"","order":93},{"id":92,"title":"Bipolar Madness, reprise","outlet":"Lanka Woman","year":2016,"category":"Bipolar depression","url":"","summary":"","order":92},{"id":91,"title":"ADHD, psychiatric epidemic or hype? (revisited)","outlet":"Lanka Woman","year":2016,"category":"ADHD","url":"","summary":"","order":91},{"id":90,"title":"Sexual abuse in Sri Lanka","outlet":"Lanka Woman","year":2016,"category":"Abuse","url":"","summary":"","order":90},{"id":89,"title":"Narcissistic mothers","outlet":"Lanka Woman","year":2016,"category":"Narcissism","url":"","summary":"","order":89},{"id":88,"title":"Do we need a diagnosis with mental health issues?","outlet":"Lanka Woman","year":2016,"category":"Psychological assessment and testing","url":"","summary":"","order":88},{"id":87,"title":"Sexuality: Sexual orientation","outlet":"Lanka Woman","year":2016,"category":"Sexuality","url":"","summary":"","order":87},{"id":86,"title":"Johnson & Johnson: the illegal and fraudulent off-label marketing of Risperdal","outlet":"","year":null,"category":"Critical evaluations of medication","url":"","summary":"","order":86},{"id":85,"title":"Black box suicide warnings for antidepressants, the real story","outlet":"","year":null,"category":"Depression","url":"","summary":"","order":85},{"id":84,"title":"Introverts and extroverts","outlet":"Lanka Woman","year":2015,"category":"Psychology in general","url":"","summary":"","order":84},{"id":83,"title":"Conclusive new study: damaging effects of antidepressants (SSRIs) with children","outlet":"Lanka Woman","year":2015,"category":"Critical evaluations of medication","url":"","summary":"","order":83},{"id":82,"title":"Eating disorders","outlet":"Lanka Woman","year":2015,"category":"Eating disorders","url":"","summary":"","order":82},{"id":81,"title":"Sex Education","outlet":"Lanka Woman","year":2015,"category":"Sexuality","url":"","summary":"","order":81},{"id":80,"title":"Good stress and bad stress","outlet":"Lanka Woman","year":2015,"category":"Business and Organisational Psychology","url":"","summary":"","order":80},{"id":79,"title":"ADHD series","outlet":"The Nation","year":2015,"category":"ADHD","url":"","summary":"","order":79},{"id":78,"title":"Propagating ineffective medicine: Biased, selective writings and naive, ill-informed writers","outlet":"Lanka Woman","year":2015,"category":"Critical evaluations of medication","url":"","summary":"","order":78},{"id":77,"title":"Sexuality series","outlet":"The Nation","year":2015,"category":"Sexuality","url":"","summary":"","order":77},{"id":76,"title":"Manipulative, authoritarian upbringing and how to set yourself free","outlet":"Lanka Woman","year":2015,"category":"Abuse","url":"","summary":"","order":76},{"id":75,"title":"Introverts versus extroverts","outlet":"The Nation","year":2015,"category":"Psychology in general","url":"","summary":"","order":75},{"id":74,"title":"An experiment in social obedience","outlet":"Lanka Woman","year":2015,"category":"Psychology in general","url":"","summary":"","order":74},{"id":73,"title":"Q's and A's with Dr Marcel: The chemical imbalance myth, Bipolar depression and ADHD","outlet":"Lanka Woman","year":2015,"category":"Psychology in general","url":"","summary":"","order":73},{"id":72,"title":"Depression series","outlet":"The Nation","year":2015,"category":"Depression","url":"","summary":"","order":72},{"id":71,"title":"Psychological context of female sexual problems","outlet":"Lanka Woman","year":2015,"category":"Sexuality","url":"","summary":"","order":71},{"id":70,"title":"Good, bad stress","outlet":"The Nation","year":2015,"category":"Business and Organisational Psychology","url":"","summary":"","order":70},{"id":69,"title":"Psychological testing: Big business but little relevance","outlet":"Lanka Woman","year":2015,"category":"Business and Organisational Psychology","url":"","summary":"","order":69},{"id":68,"title":"Eating disorders","outlet":"The Nation","year":2015,"category":"Eating disorders","url":"","summary":"","order":68},{"id":67,"title":"Peer pressure, robbed of opinion","outlet":"The Nation","year":2015,"category":"Child psychology","url":"","summary":"","order":67},{"id":66,"title":"Shocking truths about shock treatment","outlet":"Lanka Woman, The Nation","year":2015,"category":"Electroconvulsive treatment (ECT)","url":"","summary":"","order":66},{"id":65,"title":"No right way or amount of time to grieve","outlet":"The Nation","year":2015,"category":"Emotions","url":"","summary":"","order":65},{"id":64,"title":"Anxiety, a lady clad in brightly red","outlet":"The Nation","year":2015,"category":"Emotions","url":"","summary":"","order":64},{"id":63,"title":"Adverse effects of internet addiction","outlet":"The Nation","year":2014,"category":"Addictions","url":"","summary":"","order":63},{"id":62,"title":"Don't allow drinks to drink you","outlet":"The Nation","year":2014,"category":"Addictions","url":"","summary":"","order":62},{"id":61,"title":"ADHD with adults: a lucrative new market","outlet":"Lanka Woman","year":2014,"category":"ADHD","url":"","summary":"","order":61},{"id":60,"title":"DSM(5): Bestseller with little psychiatric use","outlet":"Lanka Woman","year":2014,"category":"DSM-5","url":"","summary":"","order":60},{"id":59,"title":"Positive psychology: old wine in new bottles","outlet":"Lanka Woman","year":2014,"category":"Positive Psychology","url":"","summary":"","order":59},{"id":58,"title":"Teen love affairs and depression","outlet":"Lanka Woman","year":2014,"category":"Depression","url":"","summary":"","order":58},{"id":57,"title":"Withdrawal effects","outlet":"Lanka Woman","year":2014,"category":"Critical evaluations of medication","url":"","summary":"","order":57},{"id":56,"title":"Succession in the family business","outlet":"Lanka Woman","year":2014,"category":"Business and Organisational Psychology","url":"","summary":"","order":56},{"id":55,"title":"ADHD, what is it again (and what not)?","outlet":"Lanka Woman","year":2014,"category":"ADHD","url":"","summary":"","order":55},{"id":54,"title":"Depression and how to really deal with it","outlet":"Lanka Woman","year":2014,"category":"Depression","url":"","summary":"","order":54},{"id":53,"title":"Facebook","outlet":"Lanka Woman, The Nation","year":2014,"category":"Psychology in general","url":"","summary":"","order":53},{"id":52,"title":"Abusive relationships","outlet":"Lanka Woman","year":2014,"category":"Abuse","url":"","summary":"","order":52},{"id":51,"title":"Cognitive behaviour therapy, does it really work?","outlet":"Lanka Woman","year":2014,"category":"Cognitive Behaviour Therapy","url":"","summary":"","order":51},{"id":50,"title":"Readers' questions regarding depression","outlet":"Lanka Woman","year":2014,"category":"Depression","url":"","summary":"","order":50},{"id":49,"title":"Bipolar Madness Revisited","outlet":"Lanka Woman","year":2013,"category":"Bipolar depression","url":"","summary":"","order":49},{"id":48,"title":"The forgiveness trap","outlet":"Lanka Woman, The Nation","year":2013,"category":"Abuse","url":"","summary":"","order":48},{"id":47,"title":"Psychotherapy and Buddhism","outlet":"Lanka Woman","year":2013,"category":"Spirituality","url":"","summary":"","order":47},{"id":46,"title":"They need someone to listen to","outlet":"The Nation","year":2013,"category":"Psychology in general","url":"","summary":"","order":46},{"id":45,"title":"Depression, alleged genetic causes and the \"medical model\"","outlet":"Lanka Woman","year":2013,"category":"Depression","url":"","summary":"","order":45},{"id":44,"title":"Emotional overeating","outlet":"Lanka Woman","year":2013,"category":"Eating disorders","url":"","summary":"","order":44},{"id":43,"title":"Divorcing with children","outlet":"Lanka Woman","year":2013,"category":"Family life","url":"","summary":"","order":43},{"id":42,"title":"Why antidepressants don't work","outlet":"Lanka Woman","year":2013,"category":"Depression","url":"","summary":"","order":42},{"id":41,"title":"Tips for a fair fight with your spouse","outlet":"Lanka Woman","year":2013,"category":"Family life","url":"","summary":"","order":41},{"id":40,"title":"Psychological / Psychiatric Assessment","outlet":"Lanka Woman","year":2013,"category":"DSM-5","url":"","summary":"","order":40},{"id":39,"title":"Bipolar Madness","outlet":"Lanka Woman","year":2013,"category":"Bipolar depression","url":"","summary":"","order":39},{"id":38,"title":"\"Electroshock Treatment\"","outlet":"Lanka Woman","year":2012,"category":"Electroconvulsive treatment (ECT)","url":"","summary":"","order":38},{"id":37,"title":"The \"Chemical Imbalance\" Myth","outlet":"Lanka Woman","year":2012,"category":"Depression","url":"","summary":"","order":37},{"id":36,"title":"ADHD, psychiatric epidemic or hype?","outlet":"Lanka Woman","year":2012,"category":"ADHD","url":"","summary":"","order":36},{"id":35,"title":"Sexual Abuse by Parents","outlet":"Lanka Woman","year":2012,"category":"Abuse","url":"","summary":"","order":35},{"id":34,"title":"Teen love affairs can lead to depression and suicides","outlet":"The Sunday Observer","year":2012,"category":"Depression","url":"","summary":"","order":34},{"id":33,"title":"Grieving is normal, it's not a mental illness","outlet":"Lanka Woman","year":2012,"category":"Emotions","url":"","summary":"","order":33},{"id":32,"title":"Post Traumatic Stress Disorder","outlet":"Lanka Woman","year":2012,"category":"Emotions","url":"","summary":"","order":32},{"id":31,"title":"Self-harm, a growing trend among the youth","outlet":"The Sunday Observer","year":2012,"category":"Abuse","url":"","summary":"","order":31},{"id":30,"title":"Anger Management","outlet":"Lanka Woman","year":2012,"category":"Emotions","url":"","summary":"","order":30},{"id":29,"title":"Psychotherapy/counselling in Sri Lanka","outlet":"The Daily Mirror, Lanka Woman","year":2012,"category":"Psychology in general","url":"","summary":"","order":29},{"id":28,"title":"\"Feelings are stronger than the mind\"","outlet":"The Daily Mirror, The Daily News, Lanka Woman","year":2012,"category":"Psychology in general","url":"","summary":"","order":28},{"id":27,"title":"Valium and other Benzodiazepines, failure drugs par excellence","outlet":"The Sunday Leader, Lanka Woman","year":2012,"category":"Critical evaluations of medication","url":"","summary":"","order":27},{"id":26,"title":"Empty nest syndrome","outlet":"Lanka Woman","year":2011,"category":"Family life","url":"","summary":"","order":26},{"id":25,"title":"\"Nature versus nurture\" and mental diseases","outlet":"The Sunday Leader, Lanka Woman","year":2011,"category":"DSM-5","url":"","summary":"","order":25},{"id":24,"title":"Emotions, revisited","outlet":"The Sunday Leader","year":2011,"category":"Emotions","url":"","summary":"","order":24},{"id":23,"title":"Emotions in the Boardroom","outlet":"The Sunday Leader, Lanka Woman","year":2011,"category":"Business and Organisational Psychology","url":"","summary":"","order":23},{"id":22,"title":"Depression and how to deal with it, Part 3/4: About anti-depressants","outlet":"Lanka Woman","year":2011,"category":"Depression","url":"","summary":"","order":22},{"id":21,"title":"Weight loss","outlet":"The Sunday Leader","year":2011,"category":"Psychology in general","url":"","summary":"","order":21},{"id":20,"title":"Depression and how to deal with it, Part 2","outlet":"Lanka Woman","year":2011,"category":"Depression","url":"","summary":"","order":20},{"id":19,"title":"Alcohol addiction and how to deal with it","outlet":"The Sunday Leader","year":2011,"category":"Addictions","url":"","summary":"","order":19},{"id":18,"title":"Depression and how to deal with it, Part 1","outlet":"Lanka Woman","year":2011,"category":"Depression","url":"","summary":"","order":18},{"id":17,"title":"Antidepressants and the \"chemical-imbalance\" hoax","outlet":"The Sunday Leader, The Daily Mirror","year":2011,"category":"Depression","url":"","summary":"","order":17},{"id":16,"title":"A helping hand in your hour of need","outlet":"Lanka Woman","year":2010,"category":"Psychology in general","url":"","summary":"","order":16},{"id":15,"title":"Child psychology: dealing with (cyber) bullying","outlet":"The Sunday Leader","year":2010,"category":"Child psychology","url":"","summary":"","order":15},{"id":14,"title":"Breast cancer and emotional support","outlet":"The Sunday Leader, Lanka Woman","year":2010,"category":"Psychology in general","url":"","summary":"","order":14},{"id":13,"title":"Marriage, troubled waters and a possible bridge","outlet":"The Sunday Leader, Lanka Woman","year":2010,"category":"Family life","url":"","summary":"","order":13},{"id":12,"title":"Anorexia, bulimia and binge eating disorders: a cry for (self)love?","outlet":"The Sunday Leader, Lanka Woman","year":2010,"category":"Eating disorders","url":"","summary":"","order":12},{"id":11,"title":"Child psychology: why is my daughter cutting herself?","outlet":"The Sunday Leader, Lanka Woman","year":2010,"category":"Child psychology","url":"","summary":"","order":11},{"id":10,"title":"Anxiety disorders, a psychological approach","outlet":"The Sunday Leader","year":2010,"category":"Emotions","url":"","summary":"","order":10},{"id":9,"title":"Child psychology: dealing with (exam) stress","outlet":"The Sunday Leader, Lanka Woman","year":2010,"category":"Child psychology","url":"","summary":"","order":9},{"id":8,"title":"Addictions: a psychological way out","outlet":"The Sunday Leader, Lanka Woman","year":2010,"category":"Addictions","url":"","summary":"","order":8},{"id":7,"title":"Depression in Sri Lanka, taking pills or talking? A psychotherapeutic answer","outlet":"The Sunday Leader","year":2010,"category":"Depression","url":"","summary":"","order":7},{"id":6,"title":"Homosexuality in Sri Lanka, taking pills or talking?","outlet":"The Sunday Leader, Lanka Woman","year":2010,"category":"Sexuality","url":"","summary":"","order":6},{"id":5,"title":"Emotional abuse, the silencing enemy","outlet":"The Sunday Leader, Lanka Woman","year":2010,"category":"Abuse","url":"","summary":"","order":5},{"id":4,"title":"Making a decision the unconscious way","outlet":"The Sunday Leader, Lanka Woman","year":2010,"category":"Psychology in general","url":"","summary":"","order":4},{"id":3,"title":"Depression in Sri Lanka, taking pills or talking?","outlet":"The Island","year":2010,"category":"Depression","url":"","summary":"","order":3},{"id":2,"title":"Feelings are stronger than the mind: Eminent Dutch Psychologist promulgates fresh outlook in Sri Lanka","outlet":"The Island","year":2010,"category":"Press interview","url":"","summary":"","order":2},{"id":1,"title":"The Psychologist From Holland Who Took A Closer Look At Sri Lanka","outlet":"The Sunday Leader","year":2010,"category":"Press interview","url":"","summary":"","order":1}];
+const CFG = { days:[2,3,4,5,6], first:8, last:18, noticeH:24, aheadDays:42 };
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ic = (id, c='') => `<svg class="ic ${c}"><use href="#${id}"/></svg>`;
+const show = (el, cls, txt) => { el.className = 'note ' + cls; el.textContent = txt; el.hidden = false; };
+let live = false, passcode = '';
+
+/* ---------- WhatsApp message templates (edit the wording here) ---------- */
+const WA = {
+  practice: '94772310869',
+  request: `Hello Dr. de Roos,
+
+I would like to request an appointment.
+
+Name: {name}
+Date and time: {when} (Sri Lanka time)
+Session: {type}, {mode}
+Phone: {phone}
+Email: {email}
+
+Thank you.`,
+  confirmed: `Dear {name},
+
+Your appointment with Dr. Marcel de Roos is confirmed.
+
+Date and time: {when} (Sri Lanka time)
+Session: {type}, {mode}
+
+If you need to cancel or reschedule, please let us know at least 24 hours in advance.
+
+Dr. Marcel de Roos
+29 Chapel Road, Nugegoda`
+};
+/* Local numbers such as 077 123 4567 become 94771234567. */
+const waNumber = n => { const t = String(n).trim(); let d = t.replace(/\(0\)/g, '').replace(/\D/g, ''); if (t.startsWith('+')) return d; if (d.startsWith('00')) return d.slice(2); if (d.startsWith('0')) return '94' + d.slice(1); return d.length === 9 ? '94' + d : d; };
+const waWhen = slot => `${new Date(slot.slice(0,10) + 'T00:00').toLocaleDateString('en-GB', {weekday:'long', day:'numeric', month:'long', year:'numeric'})}, ${slot.slice(11,16)}`;
+const waLink = (number, tpl, b) => `https://wa.me/${number}?text=${encodeURIComponent(tpl.replace(/\{(\w+)\}/g, (m, k) => k === 'when' ? waWhen(b.slot) : b[k] ?? m))}`;
+
+/* ---------- Layout behaviour ---------- */
+const hdr = $('#hdr'), menu = $('#menu'), burger = $('#burger'), mcta = $('#mcta');
+addEventListener('scroll', () => {
+  hdr.classList.toggle('stuck', scrollY > 40);
+  const b = $('#book').getBoundingClientRect();
+  mcta.classList.toggle('show', scrollY > 600 && !(b.top < innerHeight && b.bottom > 0));
+}, {passive:true});
+const setMenu = o => { menu.classList.toggle('open', o); menu.classList.toggle('top0', scrollY > 40); burger.setAttribute('aria-expanded', o); burger.innerHTML = ic(o ? 'x' : 'menu'); document.body.style.overflow = o ? 'hidden' : ''; };
+burger.onclick = () => setMenu(!menu.classList.contains('open'));
+menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+$('#yNow').textContent = new Date().getFullYear();
+$$('[data-photo]').forEach(p => { const img = p.querySelector('img'); const ok = () => p.classList.add('has-img'); const bad = () => img.remove(); if (img.complete) (img.naturalWidth ? ok() : bad()); else { img.onload = ok; img.onerror = bad; } });
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('seen'); io.unobserve(e.target); } }), {threshold:.1, rootMargin:'0px 0px -40px 0px'});
+$$('.rv').forEach(el => io.observe(el));
+
+/* ---------- Booking ---------- */
+// Sri Lanka "wall clock" time, so slot maths matches the practice regardless of visitor time zone
+const slNow = () => new Date(new Date().toLocaleString('sv-SE', {timeZone:'Asia/Colombo'}).replace(' ', 'T'));
+const pad = n => String(n).padStart(2, '0');
+const dKey = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const sKey = (d, h) => `${dKey(d)}T${pad(h)}:00`;
+const hLabel = h => `${h > 12 ? h-12 : h}:00 ${h >= 12 ? 'pm' : 'am'}`;
+const fmtDay = d => d.toLocaleDateString('en-GB', {weekday:'long', day:'numeric', month:'long'});
+const bk = { booked:new Set(), days:[], day:null, slot:null };
+
+function buildDays() {
+  const now = slNow(), d = new Date(now); d.setHours(0,0,0,0);
+  bk.days = [];
+  for (let i = 0; i <= CFG.aheadDays; i++) { const x = new Date(d); x.setDate(d.getDate()+i); if (CFG.days.includes(x.getDay())) bk.days.push(x); }
+}
+function slotState(day, h) {
+  const t = new Date(day); t.setHours(h,0,0,0);
+  if ((t - slNow()) / 36e5 < CFG.noticeH) return 'past';
+  return bk.booked.has(sKey(day, h)) ? 'booked' : 'free';
+}
+function freeCount(day) { let n = 0; for (let h = CFG.first; h <= CFG.last; h++) if (slotState(day,h) === 'free') n++; return n; }
+
+function demoBooked() { // preview only: realistic-looking taken slots
+  const s = new Set(); let seed = 7;
+  const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
+  bk.days.forEach((d, i) => { for (let h = CFG.first; h <= CFG.last; h++) if (rnd() < (i < 4 ? .62 : .38)) s.add(sKey(d,h)); });
+  return s;
+}
+async function loadSlots() {
+  try { const r = await fetch('api.php?r=slots', {cache:'no-store'}); if (r.ok) { const j = await r.json(); if (Array.isArray(j.booked)) { bk.booked = new Set(j.booked); live = true; return; } } } catch (e) {}
+  bk.booked = demoBooked();
+}
+function renderDays() {
+  $('#days').innerHTML = bk.days.map((d,i) => {
+    const n = freeCount(d), on = bk.day && dKey(bk.day) === dKey(d);
+    return `<button type="button" class="day${on?' on':''}${n?'':' full'}" data-i="${i}" ${n?'':'disabled'} role="option" aria-selected="${on}">
+      <span class="wd">${d.toLocaleDateString('en-GB',{weekday:'short'})}</span><span class="dn">${d.getDate()}</span>
+      <span class="mo">${d.toLocaleDateString('en-GB',{month:'short'})}</span><span class="fr">${n ? n + ' free' : 'Full'}</span></button>`;
+  }).join('');
+}
+function renderSlots() {
+  if (!bk.day) { $('#slots').innerHTML = '<div class="empty-day" style="grid-column:1/-1">Select a date to see available times.</div>'; return; }
+  let html = '';
+  for (let h = CFG.first; h <= CFG.last; h++) {
+    const st = slotState(bk.day, h), k = sKey(bk.day, h), on = bk.slot === k;
+    html += `<button type="button" class="slot ${st==='free'?'':st}${on?' on':''}" data-k="${k}" ${st==='free'?'':'disabled'} aria-pressed="${on}">
+      <span>${hLabel(h)}</span>${st==='booked'?'<small>Booked</small>':''}</button>`;
+  }
+  $('#slots').innerHTML = html;
+}
+function renderSummary() {
+  const mode = $('input[name=mode]:checked').value, type = $('#bType').value;
+  const w = $('#sWhen');
+  if (bk.slot) { const [d,t] = bk.slot.split('T'); const dt = new Date(d+'T00:00'); w.textContent = `${fmtDay(dt)}, ${hLabel(+t.slice(0,2))}`; w.classList.remove('ph'); }
+  else { w.textContent = 'Select a date and time'; w.classList.add('ph'); }
+  $('#sType').textContent = `${type}, ${mode.toLowerCase()}`;
+  $('#sWhere').textContent = mode === 'In person' ? '29 Chapel Road, Nugegoda' : mode === 'Phone' ? 'Dr. de Roos will call you' : 'Video link sent before the session';
+  $('#bkSubmit').disabled = !bk.slot;
+}
+function renderNext() {
+  for (const d of bk.days) for (let h = CFG.first; h <= CFG.last; h++) if (slotState(d,h) === 'free') {
+    $('#nextSlot').textContent = `${d.toLocaleDateString('en-GB',{weekday:'short', day:'numeric', month:'short'})}, ${hLabel(h)}`; return;
+  }
+  $('#nextSlot').textContent = 'Call to arrange';
+}
+function renderBooking() { renderDays(); renderSlots(); renderSummary(); renderNext(); }
+
+$('#days').onclick = e => { const b = e.target.closest('.day'); if (!b || b.disabled) return; bk.day = bk.days[+b.dataset.i]; bk.slot = null; renderBooking(); };
+$('#slots').onclick = e => { const b = e.target.closest('.slot'); if (!b || b.disabled) return; bk.slot = b.dataset.k; renderSlots(); renderSummary(); if (innerWidth < 1080) $('#bName').focus({preventScroll:true}); };
+$('#dPrev').onclick = () => $('#days').scrollBy({left:-280, behavior:'smooth'});
+$('#dNext').onclick = () => $('#days').scrollBy({left:280, behavior:'smooth'});
+$$('input[name=mode]').forEach(r => r.onchange = renderSummary);
+$('#bType').onchange = renderSummary;
+
+$('#bkForm').onsubmit = async e => {
+  e.preventDefault();
+  const err = $('#bkErr'); err.hidden = true;
+  const data = { action:'book', slot:bk.slot, name:$('#bName').value.trim(), email:$('#bEmail').value.trim(), phone:$('#bPhone').value.trim(),
+    mode:$('input[name=mode]:checked').value, type:$('#bType').value, note:$('#bNote').value.trim(), website:$('#bWeb').value };
+  if (!data.slot) return show(err, 'err', 'Please choose a date and time.');
+  if (!data.name || !/^\S+@\S+\.\S+$/.test(data.email) || !data.phone) { show(err, 'err', 'Please enter your name, a valid email and a phone number.'); return; }
+  const btn = $('#bkSubmit'); btn.disabled = true; btn.textContent = 'Sending…';
+  const tab = window.open('', '_blank');   // opened during the click so it is not blocked as a pop-up
+  if (tab) tab.opener = null;
+  try {
+    if (live) {
+      const r = await fetch('api.php', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(data)});
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok) { if (r.status === 409) { await loadSlots(); bk.slot = null; renderBooking(); } throw new Error(j.error || 'Something went wrong. Please call to book.'); }
+    } else { demoBookings.push({...data, id:String(Date.now()), status:'pending', created:new Date().toISOString()}); }
+    bk.booked.add(data.slot);
+    $('#doneText').textContent = `Thank you, ${data.name.split(' ')[0]}. Your request for ${$('#sWhen').textContent} has been sent. Dr. de Roos will confirm by phone or email.` + (live ? '' : ' (Preview: not actually sent.)');
+    const url = waLink(WA.practice, WA.request, data);
+    $('#waSend').href = url; if (tab) tab.location.replace(url);
+    $('#doneText').textContent += ' Please also press Send in WhatsApp to message the practice.';
+    $('#bkForm').hidden = true; $('#bkDone').hidden = false;
+    $('#bkCard').scrollIntoView({behavior:'smooth', block:'center'});
+  } catch (x) { if (tab) tab.close(); show(err, 'err', x.message); }
+  btn.textContent = 'Request appointment'; renderSummary();
+};
+$('#bkAgain').onclick = () => { $('#bkForm').reset(); bk.slot = null; $('#bkForm').hidden = false; $('#bkDone').hidden = true; renderBooking(); };
+
+/* ---------- Publications ---------- */
+const PER = 10;
+let pubs = [];
+const pst = { q:'', cat:'', yr:'', page:1 };
+const sortPubs = () => pubs.sort((a,b) => (b.year||0) - (a.year||0) || (b.order||0) - (a.order||0));
+async function loadPubs() {
+  for (const src of ['api.php', 'publications.json']) {
+    try { const r = await fetch(src, {cache:'no-store'}); if (r.ok) { const d = await r.json(); if (Array.isArray(d) && d.length) { pubs = d; break; } } } catch (e) {}
+  }
+  if (!pubs.length) pubs = FALLBACK.slice();
+  sortPubs(); buildPubUI(); renderPubs();
+}
+function buildPubUI() {
+  const cats = [...new Set(pubs.map(p => p.category).filter(Boolean))].sort();
+  const yrs = [...new Set(pubs.map(p => p.year).filter(Boolean))].sort((a,b) => b-a);
+  $('#cat').innerHTML = '<option value="">All topics</option>' + cats.map(c => `<option${c===pst.cat?' selected':''}>${esc(c)}</option>`).join('');
+  $('#yr').innerHTML = '<option value="">All years</option>' + yrs.map(y => `<option${String(y)===pst.yr?' selected':''}>${y}</option>`).join('');
+  $('#fCat').innerHTML = cats.map(c => `<option>${esc(c)}</option>`).join('');
+  $('#outlets').innerHTML = [...new Set(pubs.flatMap(p => (p.outlet||'').split(', ')).filter(Boolean))].map(o => `<option value="${esc(o)}">`).join('');
+  const top = ['Depression','Family life','Abuse','ADHD','Psychodynamic psychotherapy','Emotions','Sexuality','DSM-5','Child psychology','Existential Psychotherapy'].filter(c => cats.includes(c));
+  $('#chips').innerHTML = `<button class="chip" data-c="">All topics</button>` + top.map(c => `<button class="chip" data-c="${esc(c)}">${esc(c)}</button>`).join('');
+  const n = pubs.length; $('#pubCount').innerHTML = `${Math.floor(n/10)*10}<sup>+</sup>`;
+  const f = pubs[0], outlets = new Set(pubs.flatMap(p => (p.outlet||'').split(', ')).filter(Boolean)).size;
+  $('#feat').innerHTML = `<div class="feat-main"><div class="tagline">${ic('pen','ic-sm')}Latest column</div>
+    <h3>${esc(f.title)}</h3><p>${esc(f.summary || `Published in ${f.outlet || 'Lanka Woman'}${f.year ? ', ' + f.year : ''}. ${f.category ? 'Topic: ' + f.category + '.' : ''}`)}</p>
+    ${f.full ? `<a class="link" style="margin-top:22px" href="#article-${f.id}">Read article ${ic('arrow','ic-sm')}</a>` : f.url ? `<a class="link" style="margin-top:22px" href="${esc(f.url)}" target="_blank" rel="noopener">Read article ${ic('arrow','ic-sm')}</a>` : ''}</div>
+    <div class="feat-side"><div><b>${n}</b><p>articles and interviews on depression, relationships, ADHD, trauma and psychotherapy.</p></div><div class="outlets">Across ${outlets} publications since 2010</div></div>`;
+}
+const filtered = () => { const q = pst.q.toLowerCase().trim(); return pubs.filter(p => (!pst.cat || p.category === pst.cat) && (!pst.yr || String(p.year) === pst.yr) && (!q || [p.title,p.outlet,p.category,p.summary].join(' ').toLowerCase().includes(q))); };
+function renderPubs() {
+  const list = filtered(), pages = Math.max(1, Math.ceil(list.length / PER));
+  pst.page = Math.min(pst.page, pages);
+  const sl = list.slice((pst.page-1)*PER, pst.page*PER);
+  $('#resN').textContent = `${list.length} ${list.length===1?'article':'articles'}`;
+  $('#resP').textContent = list.length ? `Page ${pst.page} of ${pages}` : '';
+  $('#rows').innerHTML = sl.length ? sl.map(p => `<li class="prow"><span class="yr">${p.year || '—'}</span>
+    <div><h4>${p.full ? `<a href="#article-${p.id}">${esc(p.title)}</a>` : p.url ? `<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>` : esc(p.title)}</h4>
+    <div class="meta">${ic('news')}${esc(p.outlet || 'Article')}</div>${p.summary ? `<p class="sum">${esc(p.summary)}</p>` : ''}</div>
+    <span class="tag">${esc(p.category || 'General')}</span></li>`).join('') : '<li class="none">No articles match your search.</li>';
+  $$('.chip').forEach(c => c.classList.toggle('on', c.dataset.c === pst.cat));
+  const el = $('#pager'), pg = pst.page;
+  if (pages <= 1) { el.innerHTML = ''; return; }
+  const nums = []; for (let i = 1; i <= pages; i++) if (i===1 || i===pages || Math.abs(i-pg) <= 1) nums.push(i); else if (nums.at(-1) !== 0) nums.push(0);
+  el.innerHTML = `<button class="pg" data-p="${pg-1}" ${pg===1?'disabled':''} aria-label="Previous">${ic('left','ic-sm')}</button>` +
+    nums.map(n => n ? `<button class="pg${n===pg?' on':''}" data-p="${n}" ${n===pg?'aria-current="page"':''}>${n}</button>` : '<span class="gap">…</span>').join('') +
+    `<button class="pg" data-p="${pg+1}" ${pg===pages?'disabled':''} aria-label="Next">${ic('right','ic-sm')}</button>`;
+}
+$('#pager').onclick = e => { const b = e.target.closest('[data-p]'); if (!b || b.disabled) return; pst.page = +b.dataset.p; renderPubs(); $('.res').scrollIntoView({behavior:'smooth', block:'center'}); };
+let tq; $('#q').oninput = e => { clearTimeout(tq); tq = setTimeout(() => { pst.q = e.target.value; pst.page = 1; renderPubs(); }, 150); };
+$('#cat').onchange = e => { pst.cat = e.target.value; pst.page = 1; renderPubs(); };
+$('#yr').onchange = e => { pst.yr = e.target.value; pst.page = 1; renderPubs(); };
+$('#chips').onclick = e => { const c = e.target.closest('.chip'); if (!c) return; pst.cat = c.dataset.c; $('#cat').value = pst.cat; pst.page = 1; renderPubs(); };
+
+/* ---------- Article reader ---------- */
+const reader = $('#reader');
+/* Preview mode only; on the live site api.php does the same conversion. */
+const toHtml = t => { t = t.replace(/\r\n?/g, '\n').trim(); return t.split(/\n\s*\n/.test(t) ? /\n\s*\n/ : /\n/).filter(x => x.trim()).map(x => `<p>${esc(x.trim()).replace(/\n/g, '<br>')}</p>`).join(''); };
+async function route() {
+  const m = location.hash.match(/^#article-(\d+)$/);
+  if (!m) return reader.classList.remove('open');
+  const p = pubs.find(x => String(x.id) === m[1]);
+  if (!p || !p.full) return reader.classList.remove('open');
+  $('#rTitle').textContent = p.title; $('#rBody').textContent = 'Loading…';
+  reader.classList.add('open'); reader.firstElementChild.scrollTop = 0;
+  if (p.html) return void ($('#rBody').innerHTML = p.html);
+  try {
+    let r = await fetch(`api.php?r=article&id=${p.id}`, {cache:'no-store'}).catch(() => null);
+    if (!r || !r.ok || !(r.headers.get('content-type') || '').startsWith('text/html')) r = await fetch(`articles/${p.id}.html`, {cache:'no-store'});   // preview without PHP
+    if (!r.ok) throw 0; const t = await r.text(); if (location.hash === m[0]) $('#rBody').innerHTML = t; }
+  catch (e) { $('#rBody').textContent = 'This article could not be loaded.'; }
+}
+const closeR = () => { if (!reader.classList.contains('open')) return; history.replaceState(null, '', location.pathname + location.search); reader.classList.remove('open'); };
+$('#rClose').onclick = closeR; reader.onclick = e => { if (e.target === reader) closeR(); };
+addEventListener('hashchange', route);
+addEventListener('keydown', e => { if (e.key === 'Escape') closeR(); });
+
+/* ---------- Admin ---------- */
+const demoBookings = [];
+const modal = $('#modal');
+const openM = () => { modal.classList.add('open'); setTimeout(() => (passcode ? null : $('#pass').focus()), 50); };
+const closeM = () => modal.classList.remove('open');
+$('#openAdmin').onclick = openM; $('#mClose').onclick = closeM;
+modal.onclick = e => { if (e.target === modal) closeM(); };
+addEventListener('keydown', e => { if (e.key === 'Escape') { closeM(); setMenu(false); } });
+async function api(body) {
+  const r = await fetch('api.php', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({...body, passcode})});
+  const d = await r.json().catch(() => ({error:'Server error'})); if (!r.ok) throw new Error(d.error || 'Request failed'); return d;
+}
+$('#lockForm').onsubmit = async e => {
+  e.preventDefault(); passcode = $('#pass').value; const er = $('#lockErr');
+  if (live) { try { await api({action:'verify'}); } catch (x) { passcode = ''; return show(er, 'err', x.message); } }
+  $('#lockView').hidden = true; $('#adminView').hidden = false;
+  if (!live) show($('#modeNote'), 'info', 'Preview mode: no server connected, so changes are not saved. Upload the site to PHP hosting to go live.');
+  $('#fYear').value = new Date().getFullYear(); loadBookings(); renderPubAdmin();
+};
+$$('.tab').forEach(t => t.onclick = () => { $$('.tab').forEach(x => x.classList.toggle('on', x === t)); $$('[data-p]').forEach(p => { if (p.closest('#adminView')) p.hidden = p.dataset.p !== t.dataset.t; }); });
+
+async function loadBookings() {
+  let list = demoBookings;
+  if (live) { try { list = (await api({action:'bookings'})).bookings; } catch (x) { return show($('#modeNote'), 'err', x.message); } }
+  const now = sKey(slNow(), 0).slice(0,10);
+  const up = list.filter(b => b.slot.slice(0,10) >= now).sort((a,b) => a.slot.localeCompare(b.slot));
+  $('#bkList').innerHTML = up.length ? up.map(b => { const dt = new Date(b.slot.slice(0,10)+'T00:00');
+    return `<div class="li"><div><b>${dt.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})}, ${hLabel(+b.slot.slice(11,13))}<span class="st ${b.status}">${b.status}</span></b>
+      <small>${esc(b.name)} · ${esc(b.type)}${b.mode ? ', ' + esc(b.mode) : ''}<br>${esc(b.phone)} ${b.email ? '· ' + esc(b.email) : ''}${b.note ? '<br>' + esc(b.note) : ''}</small></div>
+      <div class="acts">${b.status === 'confirmed' && b.phone ? `<a class="ib" href="${esc(waLink(waNumber(b.phone), WA.confirmed, b))}" target="_blank" rel="noopener">${ic('chat','ic-sm')}WhatsApp client</a>` : ''}
+      ${b.status !== 'confirmed' ? `<button class="ib" data-s="confirmed" data-id="${b.id}">${ic('check','ic-sm')}Confirm</button>` : ''}
+      ${b.status !== 'cancelled' ? `<button class="ib red" data-s="cancelled" data-id="${b.id}">${ic('x','ic-sm')}Cancel</button>` : ''}</div></div>`; }).join('')
+    : '<p class="small" style="color:var(--muted);padding:20px 0;text-align:center">No upcoming bookings yet.</p>';
+}
+$('#bkList').onclick = async e => {
+  const b = e.target.closest('[data-s]'); if (!b) return;
+  try {
+    if (live) await api({action:'booking_status', id:b.dataset.id, status:b.dataset.s});
+    else { const x = demoBookings.find(x => x.id === b.dataset.id); if (x) x.status = b.dataset.s; }
+    if (b.dataset.s === 'cancelled') { const x = (live ? null : demoBookings.find(x => x.id === b.dataset.id)); if (live) await loadSlots(); else if (x) bk.booked.delete(x.slot); renderBooking(); }
+    loadBookings();
+  } catch (x) { show($('#modeNote'), 'err', x.message); }
+};
+$('#addForm').onsubmit = async e => {
+  e.preventDefault(); const n = $('#addNote');
+  const p = { title:$('#fTitle').value.trim(), outlet:$('#fOutlet').value.trim(), year:+$('#fYear').value || null, category:$('#fCat').value, url:$('#fUrl').value.trim(), summary:$('#fSum').value.trim(), body:$('#fBody').value.trim() };
+  if (!p.title) return show(n, 'err', 'Please add a title.');
+  try {
+    if (live) pubs = (await api({action:'add', publication:p})).publications;
+    else pubs.unshift({...p, id:Date.now(), full:!!p.body, html:p.body ? toHtml(p.body) : '', order:Math.max(0, ...pubs.map(x => x.order||0)) + 1});
+    sortPubs(); buildPubUI(); pst.page = 1; renderPubs(); renderPubAdmin();
+    e.target.reset(); $('#fYear').value = new Date().getFullYear(); show(n, 'ok', 'Publication added.');
+  } catch (x) { show(n, 'err', x.message); }
+};
+function renderPubAdmin() {
+  const q = $('#mq').value.toLowerCase();
+  $('#pubList').innerHTML = pubs.filter(p => !q || p.title.toLowerCase().includes(q)).slice(0, 60).map(p =>
+    `<div class="li"><div><b>${esc(p.title)}</b><small>${esc([p.outlet, p.year].filter(Boolean).join(' · '))}</small></div>
+    <div class="acts"><button class="ib red" data-del="${p.id}">${ic('trash','ic-sm')}Delete</button></div></div>`).join('');
+}
+$('#mq').oninput = renderPubAdmin;
+$('#pubList').onclick = async e => {
+  const b = e.target.closest('[data-del]'); if (!b) return;
+  if (!b.dataset.sure) { b.dataset.sure = 1; b.lastChild.textContent = 'Confirm'; return; }
+  const id = +b.dataset.del;
+  try { if (live) pubs = (await api({action:'delete', id})).publications; else pubs = pubs.filter(p => p.id !== id);
+    sortPubs(); buildPubUI(); renderPubs(); renderPubAdmin(); } catch (x) { show($('#modeNote'), 'err', x.message); }
+};
+
+/* ---------- Start ---------- */
+(async () => {
+  buildDays(); renderBooking(); loadPubs().then(route);
+  await loadSlots();
+  bk.day = bk.days.find(d => freeCount(d) > 0) || null;
+  renderBooking();
+})();
+</script>
+</body>
+</html>

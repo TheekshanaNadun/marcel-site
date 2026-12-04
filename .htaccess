@@ -1,0 +1,3 @@
+<FilesMatch "(^bookings\.json|^\.gcal-cache\.json|\.sqlite.*)$">
+  Require all denied
+</FilesMatch>
